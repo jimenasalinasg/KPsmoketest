@@ -64,8 +64,8 @@ export const INSIGHTS = {
     partial: true,
     takeaway: "Reach is back at October's level, carried by returning users; new users still trail.",
     items: [
-      { title: "Returning users dominate", signal: "207 users through Nov 27; 140 returning (68%). 67 new, against 79 in all of October.", soWhat: "The base is loyal; acquisition still lags.", action: "Confirm at month close; if the trend holds, prioritize an acquisition experiment for Q1." },
-      { title: "Asking stays low", signal: "28% of users sent a prompt (57 of 207; 25% in October).", soWhat: "Not a one-off, but November had an access incident during which Open Search returned no results; part of the drop is that, not the product.", action: "Prototype suggested questions on operation search and test it with 5 users." },
+      { title: "Returning users dominate", signal: "208 users through Nov 28; 141 returning (68%). 67 new, against 79 in all of October.", soWhat: "The base is loyal; acquisition still lags.", action: "Confirm at month close; if the trend holds, prioritize an acquisition experiment for Q1." },
+      { title: "Asking stays low", signal: "27% of users sent a prompt (57 of 208; 25% in October).", soWhat: "Not a one-off, but November had an access incident during which Open Search returned no results; part of the drop is that, not the product.", action: "Prototype suggested questions on operation search and test it with 5 users." },
       { title: "Lessons Learned is the top pill", signal: "26 sessions opened Lessons Learned, double Data and Institutional Docs (13 each).", soWhat: "Demand for institutional learning keeps showing.", action: "Explore surfacing Client Portal lessons when users search an operation." },
     ],
   },
