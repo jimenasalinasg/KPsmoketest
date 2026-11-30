@@ -8,7 +8,7 @@ import { buildDocs } from "./data/metricDocs.js";
 import { PURPLE, RED, BLUE, BLUE_D, BLUE_L, BLUE_M, GREEN, AMBER, SURF, BDR, INK, INK2, INK3, AMBER_PALE, ON_ACCENT, ON_DARK, ON_DARK_2, FONT, T, R, PAGE_W, SHADOW } from "./theme.js";
 
 const TOTAL_STAFF = 7287;                 // IDB staff + consultores: divisor de la penetracion (no esta en el ledger)
-const MOST_USED_PILL = "Similar Projects"; // Sin DEV (sjHJR3590z6j), sesiones que abren cada pill (paginas 67/68/69/70/257), 2025-10-01 a 2026-11-19: SP 276 > LL 264 > Lit 156 > Inst. Docs 137 > Data 92. Las metricas guardadas (rhTcgj1srgne, PJyiZSAt3EXH...) NO excluyen al equipo y daban LL primero: no usarlas. Recomputar en cada cierre
+const MOST_USED_PILL = "Similar Projects"; // Sin DEV (sjHJR3590z6j), sesiones que abren cada pill (paginas 67/68/69/70/257), 2025-10-01 a 2026-11-29: SP 280 > LL 267 > Lit 158 > Inst. Docs 138 > Data 93. Las metricas guardadas (rhTcgj1srgne, PJyiZSAt3EXH...) NO excluyen al equipo y daban LL primero: no usarlas. Recomputar en cada cierre
 
 import { CSAT } from "./data/csat.js";
 
@@ -289,7 +289,7 @@ export default function UsabilityMetrics() {
         <EngRow title="Contextual Search">
           <Kpi label="Queries" doc={docs.queries} value={fmt(ledgerSum("cs_queries"))} small note="Sum of the ledger" />
           <Kpi label="Users in a category" doc={docs.csCategoryUsers} sub="Opened ≥1 knowledge category · cumulative" value={fmt(latestSnapshot("cs_category_users_cum").value)} small note={`Unique people since Oct 21, 2025 · ${latestSnapshot("cs_category_users_cum").month}${latestSnapshot("cs_category_users_cum").month === last ? " · to date" : ""}`} />
-          <Kpi label="Most used pill" doc={docs.mostUsedPill} value={MOST_USED_PILL} small note="276 sessions, Lessons Learned 264 · Oct 2025 – Nov 19, 2026 · Sin DEV · from Fullstory, not in the ledger" warn />
+          <Kpi label="Most used pill" doc={docs.mostUsedPill} value={MOST_USED_PILL} small note="280 sessions, Lessons Learned 267 · Oct 2025 – Nov 29, 2026 · Sin DEV · from Fullstory, not in the ledger" warn />
           <Kpi label="Content engagement" doc={docs.csEngagement} value={fmt(csEngagement)} small
             note={`copy ${fmt(ledgerSum("cs_copy"))} + source/link ${fmt(ledgerSum("cs_source_link"))} + highlight ${fmt(csHighlight)} (detail ${fmt(ledgerSum("cs_highlight_detail"))} + sidebar cards ${fmt(ledgerSum("cs_highlight_cards"))}) + Global Search ${fmt(globalSearch)} (chips ${fmt(ledgerSum("cs_chips"))} + search bar ${fmt(ledgerSum("cs_search_bar"))})`} />
         </EngRow>
