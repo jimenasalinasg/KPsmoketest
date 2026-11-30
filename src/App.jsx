@@ -4851,12 +4851,12 @@ function OctoberMonthly() {
 }
 
 const NOVEMBER = {
-  through: "2026-11-28",
-  users: 208,               // Sin DEV (sjHJR3590z6j), metric_definition con segmentId, 1-28 nov
-  sessions: 805,            // BhsN9vxRPN7V sin segmento (todos los entornos)
+  through: "2026-11-29",
+  users: 209,               // Sin DEV (sjHJR3590z6j), metric_definition con segmentId, 1-29 nov
+  sessions: 811,            // BhsN9vxRPN7V sin segmento (todos los entornos)
   prompters: 57,            // Sin DEV, click A3vpsKJZw0X8
-  first_time: 67,           // control: usuarios Sin DEV desde 2025-11-30 hasta 28-nov (1819) menos hasta 31-oct (1752), misma consulta del dia
-  tourCompletion: 38,       // 38.46 redondeado
+  first_time: 68,           // control: usuarios Sin DEV desde 2025-12-01 hasta 29-nov (1820) menos hasta 31-oct (1752), misma consulta del dia
+  tourCompletion: 39,       // 39.05 redondeado
   thumbsUp: 0,
   thumbsDown: 0,
   promptGalleryClicks: 6,
@@ -4867,8 +4867,8 @@ const NOVEMBER = {
   // Consola de admin y encuestas: se cargan a mano al cierre. null = todavia no hay dato.
   csat: "100%", csatResponses: 2, csatAvg: 5.0, // manual: lista de encuestas, 1-18 nov · 2 respuestas (5,5) · top-2 box 2/2 · avg 5.00 · n=2, no es una tasa
   prompts: null, latency: null, unanswered: null, missingSources: null,
-  // Paises: usuarios unicos Sin DEV (copy) en knowledgeplatform.iadb.org, 1-28 nov (metrica 1292887714, consulta del 29-nov). Total 208 = usuarios del mes.
-  totalCountries: 29,
+  // Paises: usuarios unicos Sin DEV (copy) en knowledgeplatform.iadb.org, 1-29 nov (metrica 1292887714, consulta del 30-nov). Total 209 = usuarios del mes.
+  totalCountries: 30,
   countries: [
     { name: "United States (HQ)", code: "US", users: 123 },
     { name: "Argentina", code: "AR", users: 9 },
@@ -4897,10 +4897,11 @@ const NOVEMBER = {
     { name: "Italy", code: "IT", users: 1 },
     { name: "Jamaica", code: "JM", users: 1 },
     { name: "Paraguay", code: "PY", users: 1 },
+    { name: "Portugal", code: "PT", users: 1 },
     { name: "Suriname", code: "SR", users: 1 },
     { name: "Trinidad & Tobago", code: "TT", users: 1 },
   ],
-  // Pills: sesiones unicas con vista de pagina por pill, Sin DEV, 1-28 nov (pageDef 68 LL, 257 Data, 70 Inst. Docs, 69 Lit, 67 SP).
+  // Pills: sesiones unicas con vista de pagina por pill, Sin DEV, 1-29 nov (pageDef 68 LL, 257 Data, 70 Inst. Docs, 69 Lit, 67 SP).
   pills: { lessons: 26, data: 13, institutional: 13, literature: 11, similar: 12 },
   // LWA: personas fuera del equipo en produccion, 1-15 nov; misma receta que octubre (unicos por elemento, equipo descontado a mano).
   // Total org-wide: crear 1, copiar 1, compartir 0, catalogo 0, compartidas 0; la persona no es del equipo.
