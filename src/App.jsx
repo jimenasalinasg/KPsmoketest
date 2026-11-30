@@ -4783,6 +4783,16 @@ function OctoberMonthly() {
         ℹ <strong>Faster, but it answers less.</strong> Latency fell from 25s to 14s while the share of questions the console logs as unanswered rose from 46% to 76%, and missing sources doubled. A faster "no answer" is not an improvement. Read the four together every month: a change that moves one and hurts another is a trade-off to decide, not a win. On green chips here, up is good for answer rate and extraction; for missing sources and latency a red chip (down) is the good direction.
       </div>
 
+      {heading("🧪 QA & answer quality (October)")}
+      <div style={grid(200)}>
+        <MCard label="Project routes validated" value="709 / 709" desc="Production QA, Oct 2026: every project page loads, shows its header, detects its phase and validates lessons · 2,836 checks, 0 errors · 2 projects with lessons still in preparation" accent />
+        <MCard label="Groundedness" value="4.2 / 5" desc="Answers stay faithful to the evidence retrieved · DeepEval, Nov 6 run on 30 test questions" />
+        <MCard label="Answer relevance" value="4.1 / 5" desc="How directly the answer addresses the question · lowest of the four headline scores · DeepEval, Nov 6" />
+      </div>
+      <div style={{ background: AMBER_PALE, border: `1px solid ${BDR}`, borderLeft: `3px solid ${AMBER}`, borderRadius: R.md, padding: "10px 14px", fontSize: T.xs, color: INK2, lineHeight: 1.5 }}>
+        <strong style={{ color: INK }}>Read with care.</strong> The route QA runs on production. The answer-quality scores are preliminary: a local run on a draft set of 30 prepared questions, with provisional thresholds and approval pending. They measure answer quality on known questions, not real usage, so they do not contradict the console's 76% unanswered for October.
+      </div>
+
       {heading("📄 Content Engagement (October)")}
       <ContentEngagementCard
         rows={engagementRows(M, downloads)}
