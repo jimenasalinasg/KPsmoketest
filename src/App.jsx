@@ -4882,7 +4882,7 @@ const NOVEMBER = {
   wordDownloads: 0,
   excelDownloads: 0,
   // Consola de admin y encuestas: se cargan a mano al cierre. null = todavia no hay dato.
-  csat: "100%", csatResponses: 2, csatAvg: 5.0, // manual: lista de encuestas, 1-18 nov · 2 respuestas (5,5) · top-2 box 2/2 · avg 5.00 · n=2, no es una tasa
+  csat: "100%", csatResponses: 2, csatAvg: 5.0, // manual: lista de encuestas, cierre de noviembre (1-dic) · 2 respuestas (5,5) · top-2 box 2/2 · avg 5.00 · n=2, no es una tasa
   prompts: 185, latency: "18s", unanswered: 105, missingSources: 4, // consola de admin, vista mensual del 1-dic-2026 (63 usuarios, 155 sesiones, 185 preguntas). 105 sin respuesta (57%), coincide con el incidente de acceso a los entornos del Banco
   // Paises: usuarios unicos Sin DEV (copy) en knowledgeplatform.iadb.org, 1-30 nov (metrica 1292887714, consulta del 1-dic, cierre). Total 213 = usuarios del mes.
   totalCountries: 30,
@@ -5182,7 +5182,7 @@ function NovemberMonthly() {
       <div style={{ background: SURF, border: `1px dashed ${BDR}`, borderRadius: R.lg, padding: "16px 20px", fontSize: T.xs, color: INK3, lineHeight: 1.6 }}>
         <strong style={{ color: INK2 }}>November is closed.</strong> It covers Nov 1–30, closed on Dec 1. Countries, pills and the Open Search and pill funnels are read for the full month; the session sweep covers 27 sessions from Nov 1–26; LWA and the LWA funnel are still Nov 1–15.
         <br/><br/><strong style={{ color: INK2 }}>Where the numbers come from.</strong> Users, prompters, onboarding, feedback, search clicks, countries, pills, funnels and LWA are read from FullStory on the Sin DEV segment (LWA removes the team by hand, as in October); sessions count all environments, team included. New users are the cumulative unique users to date minus October's close, read the same day. Highlights, copies, source clicks and pill views come from the ledger (data/kp_ledger.csv, segment Sin DEV (copy)). Frequent and power users use a rolling 28-day window that ends on Nov 30, with the team accounts removed by hand.
-        <br/><br/><strong style={{ color: INK2 }}>Still empty:</strong> retention cohorts. CSAT is loaded by hand from the survey list (two responses so far, both 5 stars). They are loaded at the close, not estimated.
+        <br/><br/><strong style={{ color: INK2 }}>Still empty:</strong> retention cohorts. CSAT is loaded by hand from the survey list (two responses in November, both 5 stars). They are loaded at the close, not estimated.
       </div>
 
     </div>
