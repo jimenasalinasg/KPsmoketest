@@ -206,10 +206,11 @@ export const EXPLORERS = { through: "2026-11-15", base: 1692, rows: [
 ] };
 
 // Calidad de respuesta (consola de administracion): share de preguntas respondidas. Solo meses con dato.
-export const ANSWER_RATE = { "2026-09": 0.54, "2026-10": 0.24 };
+// Reexpresado el 1-dic-2026 con la vista mensual recalculada de la consola: 1 - sin respuesta / preguntas.
+export const ANSWER_RATE = { "2026-08": 237 / 256, "2026-09": 406 / 459, "2026-10": 174 / 195, "2026-11": 80 / 185 };
 // Meses que no sirven de referencia para la tasa de respuesta. Octubre: un solo usuario concentro una gran parte
 // de las preguntas y muchas de las suyas quedaron sin respuesta, asi que el 24% no representa al resto.
-export const ANSWER_RATE_OUTLIERS = { "2026-10": "un solo usuario hizo una gran parte de las preguntas del mes" };
+export const ANSWER_RATE_OUTLIERS = { "2026-11": "incidente de acceso a los entornos del Banco: la búsqueda abierta no dio resultados parte del mes" };
 export const answerRef = (months) => months.filter((m) => ANSWER_RATE[m] != null && !ANSWER_RATE_OUTLIERS[m]).at(-1) ?? null;
 
 // Temas mas preguntados: requieren la exportacion de preguntas de la consola. Mientras sea null, la historia no se muestra.
