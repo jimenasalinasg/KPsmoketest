@@ -31,7 +31,7 @@
       "2026-08": 0,
       "2026-09": 18,
       "2026-10": 104,
-      "2026-11": 118
+      "2026-11": 119
     },
     "cs_copy": {
       "2025-10": 13,
@@ -193,7 +193,7 @@
       "2026-08": 15,
       "2026-09": 19.8,
       "2026-10": 14.9,
-      "2026-11": 13.9
+      "2026-11": 13.7
     },
     "cs_category_users": {
       "2025-11": 35,
@@ -208,7 +208,7 @@
       "2026-08": 43,
       "2026-09": 41,
       "2026-10": 56,
-      "2026-11": 44
+      "2026-11": 45
     },
     "cs_category_users_cum": {
       "2025-10": 26,
@@ -224,7 +224,7 @@
       "2026-08": 379,
       "2026-09": 401,
       "2026-10": 440,
-      "2026-11": 469
+      "2026-11": 470
     },
     "frequent_users": {
       "2026-04": 151,
@@ -278,7 +278,7 @@
     "sessions": {
       "2026-09": 17274,
       "2026-10": 18358,
-      "2026-11": 19169
+      "2026-11": 19204
     },
     "unique_users": {
       "2026-04": 1357,
@@ -356,10 +356,10 @@
     {
       "month": "2026-11",
       "metric": "avg_active_time_s",
-      "value": 13.9,
+      "value": 13.7,
       "type": "snapshot",
       "source": "fullstory metric vpWvDQswlPB4 + segment 'Sin DEV (copy)' sjHJR3590z6j",
-      "note": "Nov = days 1-29 (month to date); average active time on page per page view (ms/1000), single-month window; average, never summed"
+      "note": "Nov = full month 1-30 (closed 2026-12-01); average active time on page per page view (ms/1000); average, never summed"
     },
     {
       "month": "2025-11",
@@ -460,10 +460,10 @@
     {
       "month": "2026-11",
       "metric": "cs_category_users",
-      "value": 44,
+      "value": 45,
       "type": "snapshot",
       "source": "see note",
-      "note": "Nov = days 1-29 (month to date); unique users who opened at least one knowledge category, single-month window; never summed across months"
+      "note": "Nov = full month 1-30 (closed 2026-12-01); unique users who opened at least one knowledge category; never summed across months"
     },
     {
       "month": "2025-10",
@@ -572,10 +572,10 @@
     {
       "month": "2026-11",
       "metric": "cs_category_users_cum",
-      "value": 469,
+      "value": 470,
       "type": "snapshot",
       "source": "see note",
-      "note": "Nov-2026 = through Nov 28 (month to date); CUMULATIVE unique users who opened at least one knowledge category since 2025-10-21; anchor 440 (Oct 31) + same-day delta 427-398 on start 2025-11-30 (queried 2026-11-29)"
+      "note": "Nov-2026 close (Nov 30); CUMULATIVE unique users who opened at least one knowledge category since 2025-10-21; anchor 440 (Oct 31) + same-day delta 427-397 on start 2025-12-02 (queried 2026-12-01)"
     },
     {
       "month": "2025-10",
@@ -684,10 +684,10 @@
     {
       "month": "2026-11",
       "metric": "cs_chips",
-      "value": 118,
+      "value": 119,
       "type": "additive",
       "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
-      "note": "single-month window 2026-11-01..29; calibrated css/URL recipes from the checklist (4-nov-2026)"
+      "note": "full month 2026-11-01..30 (closed 2026-12-01); calibrated css/URL recipes from the checklist (4-nov-2026)"
     },
     {
       "month": "2025-10",
@@ -799,7 +799,7 @@
       "value": 1,
       "type": "additive",
       "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
-      "note": "single-month window 2026-11-01..28 (source link, highlight and copy unchanged from Nov 27 query); calibrated css/URL recipes from the checklist (4-nov-2026)"
+      "note": "full month 2026-11-01..30 (closed 2026-12-01); calibrated css/URL recipes from the checklist (4-nov-2026)"
     },
     {
       "month": "2025-10",
@@ -911,7 +911,7 @@
       "value": 9,
       "type": "additive",
       "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
-      "note": "single-month window 2026-11-01..28 (source link, highlight and copy unchanged from Nov 27 query); calibrated css/URL recipes from the checklist (4-nov-2026)"
+      "note": "full month 2026-11-01..30 (closed 2026-12-01); calibrated css/URL recipes from the checklist (4-nov-2026)"
     },
     {
       "month": "2025-10",
@@ -1023,7 +1023,7 @@
       "value": 6,
       "type": "additive",
       "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
-      "note": "single-month window 2026-11-01..28 (source link, highlight and copy unchanged from Nov 27 query); calibrated css/URL recipes from the checklist (4-nov-2026)"
+      "note": "full month 2026-11-01..30 (closed 2026-12-01); calibrated css/URL recipes from the checklist (4-nov-2026)"
     },
     {
       "month": "2025-10",
@@ -1135,7 +1135,7 @@
       "value": 136,
       "type": "additive",
       "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
-      "note": "single-month window 2026-11-01..29; saved-metric definitions computed with segmentId sjHJR3590z6j (os_copy and os_source_panel not re-queried: Nov 28 values)"
+      "note": "full month 2026-11-01..30 (closed 2026-12-01); saved-metric definitions computed with segmentId sjHJR3590z6j"
     },
     {
       "month": "2025-10",
@@ -1247,7 +1247,7 @@
       "value": 33,
       "type": "additive",
       "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
-      "note": "single-month window 2026-11-01..28 (source link, highlight and copy unchanged from Nov 27 query); calibrated css/URL recipes from the checklist (4-nov-2026)"
+      "note": "full month 2026-11-01..30 (closed 2026-12-01); calibrated css/URL recipes from the checklist (4-nov-2026)"
     },
     {
       "month": "2025-10",
@@ -1359,7 +1359,7 @@
       "value": 3,
       "type": "additive",
       "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
-      "note": "single-month window 2026-11-01..28 (source link, highlight and copy unchanged from Nov 27 query); calibrated css/URL recipes from the checklist (4-nov-2026)"
+      "note": "full month 2026-11-01..30 (closed 2026-12-01); calibrated css/URL recipes from the checklist (4-nov-2026)"
     },
     {
       "month": "2026-04",
@@ -1423,7 +1423,7 @@
       "value": 45,
       "type": "snapshot",
       "source": "fullstory segments (visits to /home) minus team by hand",
-      "note": "Rolling 28-day window 2026-11-01..2026-11-28 (month to date); frequent = at least 4 visits to /home, power = at least 8; users outside the team: segment total minus team-only segment (54-9, 21-6)"
+      "note": "Rolling 28-day window 2026-11-03..2026-11-30 (Nov close); frequent = at least 4 visits to /home, power = at least 8; users outside the team: segment total minus team-only segment (54-9, 21-6)"
     },
     {
       "month": "2026-10",
@@ -1607,7 +1607,7 @@
       "value": 21,
       "type": "additive",
       "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
-      "note": "single-month window 2026-11-01..28; saved-metric definitions computed with segmentId sjHJR3590z6j"
+      "note": "full month 2026-11-01..30 (closed 2026-12-01); saved-metric definitions computed with segmentId sjHJR3590z6j"
     },
     {
       "month": "baseline",
@@ -1727,7 +1727,7 @@
       "value": 43,
       "type": "additive",
       "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
-      "note": "single-month window 2026-11-01..29; saved-metric definitions computed with segmentId sjHJR3590z6j (os_copy and os_source_panel not re-queried: Nov 28 values)"
+      "note": "full month 2026-11-01..30 (closed 2026-12-01); saved-metric definitions computed with segmentId sjHJR3590z6j"
     },
     {
       "month": "2025-10",
@@ -1839,7 +1839,7 @@
       "value": 4,
       "type": "additive",
       "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
-      "note": "single-month window 2026-11-01..28; saved-metric definitions computed with segmentId sjHJR3590z6j"
+      "note": "full month 2026-11-01..30 (closed 2026-12-01); saved-metric definitions computed with segmentId sjHJR3590z6j"
     },
     {
       "month": "2026-04",
@@ -1903,7 +1903,7 @@
       "value": 15,
       "type": "snapshot",
       "source": "fullstory segments (visits to /home) minus team by hand",
-      "note": "Rolling 28-day window 2026-11-01..2026-11-28 (month to date); frequent = at least 4 visits to /home, power = at least 8; users outside the team: segment total minus team-only segment (54-9, 21-6)"
+      "note": "Rolling 28-day window 2026-11-03..2026-11-30 (Nov close); frequent = at least 4 visits to /home, power = at least 8; users outside the team: segment total minus team-only segment (54-9, 21-6)"
     },
     {
       "month": "2026-04",
@@ -1951,7 +1951,7 @@
       "value": 967,
       "type": "snapshot",
       "source": "see note",
-      "note": "2132 + 68 / 18358 + 811 / 950 + 17 (Nov 1-29 completo; control de resta Sin DEV desde 2025-12-01: usuarios 1820-1752=68, prompters 816-799=17, sesiones directo 811 sin segmento; consultas del 2026-11-30)"
+      "note": "Cierre nov-2026 (1-30 nov completo): 2132 + 68 / 18358 + 846 / 950 + 17. Control de resta Sin DEV desde 2025-12-02: usuarios 1808-1740=68, prompters 813-796=17, sesiones directo 846 sin segmento; consultas del 2026-12-01"
     },
     {
       "month": "2026-04",
@@ -2004,10 +2004,10 @@
     {
       "month": "2026-11",
       "metric": "sessions",
-      "value": 19169,
+      "value": 19204,
       "type": "snapshot",
       "source": "see note",
-      "note": "2132 + 68 / 18358 + 811 / 950 + 17 (Nov 1-29 completo; control de resta Sin DEV desde 2025-12-01: usuarios 1820-1752=68, prompters 816-799=17, sesiones directo 811 sin segmento; consultas del 2026-11-30)"
+      "note": "Cierre nov-2026 (1-30 nov completo): 2132 + 68 / 18358 + 846 / 950 + 17. Control de resta Sin DEV desde 2025-12-02: usuarios 1808-1740=68, prompters 813-796=17, sesiones directo 846 sin segmento; consultas del 2026-12-01"
     },
     {
       "month": "2026-04",
@@ -2047,7 +2047,7 @@
       "value": 2200,
       "type": "snapshot",
       "source": "see note",
-      "note": "2132 + 68 / 18358 + 811 / 950 + 17 (Nov 1-29 completo; control de resta Sin DEV desde 2025-12-01: usuarios 1820-1752=68, prompters 816-799=17, sesiones directo 811 sin segmento; consultas del 2026-11-30)"
+      "note": "Cierre nov-2026 (1-30 nov completo): 2132 + 68 / 18358 + 846 / 950 + 17. Control de resta Sin DEV desde 2025-12-02: usuarios 1808-1740=68, prompters 813-796=17, sesiones directo 846 sin segmento; consultas del 2026-12-01"
     }
   ]
 }
