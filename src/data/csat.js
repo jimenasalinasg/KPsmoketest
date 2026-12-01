@@ -9,8 +9,8 @@ export const CSAT = [
   { m: "2026-08", pct: 40, n: 5, sat: 2, avg: 2.8 },
   { m: "2026-09", pct: 67, n: 3, sat: 2, avg: 4.33 },
   { m: "2026-10", pct: 100, n: 2, sat: 2, avg: 5.0 },
-  // Proxy FullStory (Sin DEV, 1-19 nov): 4 sesiones abren la encuesta, 2 la completan; 1 marca los 4 motivos positivos (>=4), la otra no deja leer la estrella.
-  { m: "2026-11", pct: null, label: "50–100%", n: 2, sat: null, satLabel: "≥1/2", flag: "Proxy through Nov 19 (FullStory sessions): 2 completed, 1 confirmed 4–5★, 1 unreadable · replaced at the close" },
+  // Lista de encuestas (survey list), cierre de noviembre (captura del 1-dic-2026): 2 respuestas, ambas 5 estrellas.
+  { m: "2026-11", pct: 100, n: 2, sat: 2, avg: 5.0 },
 ];
 
 // Agregado: satisfechas / respuestas de los meses que se pueden reconstruir (no promedio de porcentajes).
