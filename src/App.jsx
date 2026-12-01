@@ -4972,8 +4972,8 @@ function NovemberMonthly() {
       <div style={{ marginBottom: 8, display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: 12, flexWrap: "wrap" }}>
         <div style={{ minWidth: 0, flex: "1 1 320px" }}>
         <div style={{ fontSize: T.xs, textTransform: "uppercase", letterSpacing: "0.04em", color: INK3, marginBottom: 4 }}>Monthly Report</div>
-        <div style={{ fontSize: T.h2, fontWeight: 600, color: INK, letterSpacing: "-0.02em", marginBottom: 4 }}>November 2026 — Nov 1–{day} ({day} of 30 days)</div>
-        <div style={{ fontSize: T.sm, color: INK3 }}>IDB Knowledge Platform · Source: FullStory (segment Sin DEV) and the ledger · Updated daily, last complete day: {through}</div>
+        <div style={{ fontSize: T.h2, fontWeight: 600, color: INK, letterSpacing: "-0.02em", marginBottom: 4 }}>November 2026</div>
+        <div style={{ fontSize: T.sm, color: INK3 }}>IDB Knowledge Platform · Source: FullStory (segment Sin DEV) and the ledger · FullStory data through {through} (full month) · closed Dec 1</div>
         </div>
         <button
           onClick={() => {
@@ -5381,7 +5381,7 @@ function Benchmark() {
 
 // ── APP ───────────────────────────────────────────────────
 function App() {
-  const [view, setView] = useState("october");
+  const [view, setView] = useState("november");
   const egg = useWrappedEgg();
   const hint = useEndOfPageHint(view, view === "wrapped" || egg.open);
   const [monthOpen, setMonthOpen] = useState(false);
