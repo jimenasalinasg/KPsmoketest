@@ -882,7 +882,7 @@ const APRIL = {
   sessions: 1632,
   users: 584, // Sin DEV (sjHJR3590z6j), reexpresado 4-nov-2026; antes 588 sin segmento
   prompters: 218, // Sin DEV, reexpresado 4-nov-2026; antes 226 sin segmento
-  prompts: 429,
+  prompts: 552,              // consola de admin, vista mensual recalculada (captura del 1-dic-2026); reexpresado: antes 429
   avgTime: "16.31s",
   dropoff: 92,
   retention: 10.9,
@@ -1281,7 +1281,7 @@ const MAY = {
   users: 344, // Sin DEV (sjHJR3590z6j), reexpresado 4-nov-2026; antes 363 sin segmento
   first_time: 175,        // Sin DEV — firstSeen en rango + visito /home de produccion
   prompters: 123, // Sin DEV, reexpresado 4-nov-2026; antes 133 sin segmento
-  prompts: 625,
+  prompts: 456,              // consola de admin, vista mensual recalculada (captura del 1-dic-2026); reexpresado: antes 625
   avgTime: "20.2s",
   dropoff: 87,
   retention: 16,
@@ -1689,7 +1689,7 @@ const JUNE = {
   users: 360, // Sin DEV (sjHJR3590z6j), reexpresado 4-nov-2026; antes 379 sin segmento
   first_time: 202,        // Sin DEV — firstSeen en rango + visito /home de produccion
   prompters: 151, // Sin DEV, reexpresado 4-nov-2026; antes 160 sin segmento
-  prompts: 1025,
+  prompts: 542,              // consola de admin, vista mensual recalculada (captura del 1-dic-2026); reexpresado: antes 1025
   avgTime: "20.37s",
   dropoff: 86,
   returningUsers: 158,    // Sin DEV — users (360) menos nuevos (202)
@@ -2085,7 +2085,7 @@ const JULY = {
   users: 237, // Sin DEV (sjHJR3590z6j), reexpresado 4-nov-2026; antes 250 sin segmento
   first_time: 86,        // Sin DEV — segmento firstSeen en rango + visito /home de produccion. El 156 anterior era org-wide, sin segmento: otra poblacion
   prompters: 97, // Sin DEV, reexpresado 4-nov-2026; antes 109 sin segmento
-  prompts: 415,
+  prompts: 415,              // consola de admin; la vista recalculada del 1-dic-2026 da lo mismo (415)
   avgTime: "20.43s",
   dropoff: 85,
   returningUsers: 151,    // Sin DEV — users (237) menos nuevos (86). Recurrentes de meses anteriores
@@ -2509,7 +2509,7 @@ const AUGUST = {
   sessions: 1260,
   users: 271, // Sin DEV (sjHJR3590z6j), reexpresado 4-nov-2026; antes 287 sin segmento
   prompters: 110,         // live via MCP (metric 3GVbGeJsPBCb) // Sin DEV, reexpresado 4-nov-2026; antes 117 sin segmento
-  prompts: 634,           // manual — admin console (no FullStory metric). 1fbmp2OI4wee ("Prompts por usuario") NO sirve: da 108 para julio contra los 415 cargados, y devuelve una tabla por email
+  prompts: 256,           // consola de admin, vista mensual recalculada (captura del 1-dic-2026); reexpresado: antes 634
   returningUsers: 146,    // Sin DEV — users (271) menos nuevos (125). Recurrentes de meses anteriores
   first_time: 125,        // Sin DEV — segmento firstSeen en rango + visito /home de produccion. Ver §4 del checklist para la receta
   tourCompletion: 51,     // live via MCP (iN3brKBr4rlY) — 50.93 redondeado
@@ -2537,7 +2537,7 @@ const AUGUST = {
     sharedViewed: 0,
     withTeam: { creators: 1, created: 4, shared: 0, copied: 0, viewed: 0, sharedViewed: 0 },
   },
-  latency: "29s",         // manual — consola de admin, promedio (no mediana). Cargado 1-oct-2026 al cerrar septiembre
+  latency: "31s",        // consola de admin, vista mensual recalculada (captura del 1-dic-2026); reexpresado: antes 29s
   csat: "40%",            // manual — 5 respuestas (3,5,1,1,4) · top-2 box 2/5 · avg 2.80 (full month, closed 2026-09-07)
   totalCountries: 31,     // 32 medidos menos Paises Bajos: el mismo monitor automatico
   // que septiembre, verificado el 1-oct-2026. 32 sesiones en agosto, todas Groningen /
@@ -3317,7 +3317,7 @@ const QUALITATIVE = {
         tone: "amber",
         title: "They wait a long time for answers",
         body: "In 4 of 13 sessions, minutes pass between a question and the next action. One ended on a one-word reply; in another the user waited two and a half minutes on a country-strategy question and went back to browsing projects.",
-        soWhat: "The console average fell to 14s, so the wait is not the typical answer: it is the long ones. Read it next to the 76% of October questions the console logs as unanswered.",
+        soWhat: "The console average is 22s, so the wait is not the typical answer: it is the long ones. Look at those slow, open-ended questions first.",
         sessions: [{ id: "S-03", url: "https://app.fullstory.com/ui/o-22MBKV-na1/session/3833206081754427652:2386757367342388586:1793126326370", place: "ES" }, { id: "S-02", url: "https://app.fullstory.com/ui/o-22MBKV-na1/session/7700339469860114377:5876844348762331830:1791398332814", place: "US" }, { id: "S-06", url: "https://app.fullstory.com/ui/o-22MBKV-na1/session/3022122187867622856:6077310078458139911:1793041068147", place: "US" }, { id: "S-10", url: "https://app.fullstory.com/ui/o-22MBKV-na1/session/7014775597424000811:1323484305986912", place: "Panama" }],
       },
       {
@@ -4213,7 +4213,9 @@ const SEPTEMBER = {
   sessions: 1432,
   users: 267, // Sin DEV (sjHJR3590z6j), reexpresado 4-nov-2026; antes 292 sin segmento
   prompters: 124,          // live via MCP (metric 3GVbGeJsPBCb) // Sin DEV, reexpresado 4-nov-2026; antes 131 sin segmento
-  prompts: 867,            // manual — consola de admin. Columna "questions", la misma que dio 415 en jul y 634 en ago
+  prompts: 459,            // consola de admin, vista mensual recalculada (captura del 1-dic-2026); reexpresado: antes 867
+  unanswered: 53,          // consola de admin, vista recalculada 1-dic: preguntas sin respuesta (12%)
+  missingSources: 27,      // consola de admin, vista recalculada 1-dic (antes 28)
   returningUsers: 157,     // users (267) menos nuevos (110)
   first_time: 110,         // ver nota: el segmento firstSeen da 107, la resta de control da 110. Se usa 110
   tourCompletion: 40,      // live via MCP (iN3brKBr4rlY) — 40.14 redondeado
@@ -4231,7 +4233,7 @@ const SEPTEMBER = {
   copiedOpenSearch: L("2026-09", "os_copy"),  // ledger os_copy · Sin DEV (copy)
   wordDownloads: 5,        // live via MCP (3EkjBy6jYByB)
   excelDownloads: 1,       // live via MCP (FIw2VjBWkJ6J)
-  latency: "25s",          // manual — consola de admin, promedio (no mediana). Ago 29s
+  latency: "25s",          // consola de admin, vista recalculada 1-dic: igual (25s)
   csat: "67%",             // manual — 3 respuestas (5,3,5) · top-2 box 2/3 · avg 4.33
   totalCountries: 30,       // 31 medidos menos Países Bajos: monitor automatico, ver nota
   countries: [
@@ -4578,10 +4580,10 @@ const OCTOBER = {
   csat: "100%",             // manual: lista de encuestas (feedback) 2026-10-29 · 2 respuestas (5,5) · top-2 box 2/2 · avg 5.00 · n=2, no es una tasa
   csatResponses: 2,
   csatAvg: 5.0,
-  prompts: 1771,            // consola de admin, mes de octubre (foto del 3-nov): 62 usuarios, 1681 sesiones, 1771 preguntas, promedio 14s, 1351 sin respuesta, 58 fuentes faltantes
-  latency: "14s",           // consola de admin, promedio (no mediana). Sep 25s
-  unanswered: 1351,         // consola de admin, octubre: preguntas sin respuesta (76%). Sep 46%
-  missingSources: 58,       // consola de admin, octubre: fuentes faltantes reportadas. Sep 28
+  prompts: 195,             // consola de admin, vista mensual recalculada (captura del 1-dic-2026); reexpresado: antes 1771 (foto del 3-nov con 1681 sesiones; la vista nueva da 61 usuarios y 108 sesiones)
+  latency: "22s",           // consola de admin, vista mensual recalculada (captura del 1-dic-2026); reexpresado: antes 14s
+  unanswered: 21,           // consola de admin, vista mensual recalculada (captura del 1-dic-2026); reexpresado: antes 1351 (76%); ahora 11%
+  missingSources: 12,       // consola de admin, vista mensual recalculada (captura del 1-dic-2026); reexpresado: antes 58
   totalCountries: 26,       // paises con actividad Sin DEV (copy) en knowledgeplatform.iadb.org, 1-31 oct. ATENCION: poblacion distinta de la tabla de septiembre (ver nota en la tarjeta)
   countries: [
     { name: "United States (HQ)", code: "US", users: 125 },
@@ -4777,14 +4779,14 @@ function OctoberMonthly() {
 
       {heading("🛡️ Answer quality guardrails (October)")}
       <div style={grid(160)}>
-        <MCard label="Answer rate" value={`${100 - Math.round(OCTOBER.unanswered / OCTOBER.prompts * 100)}%`} desc={`${(OCTOBER.prompts - OCTOBER.unanswered).toLocaleString("en-US")} of ${OCTOBER.prompts.toLocaleString("en-US")} questions answered · admin console · 54% in September`} accent momentum={54} />
-        <MCard label="Missing sources" value={String(OCTOBER.missingSources)} desc="Answers the console flags with a missing source · 28 in September" momentum={28} />
+        <MCard label="Answer rate" value={`${100 - Math.round(OCTOBER.unanswered / OCTOBER.prompts * 100)}%`} desc={`${(OCTOBER.prompts - OCTOBER.unanswered).toLocaleString("en-US")} of ${OCTOBER.prompts.toLocaleString("en-US")} questions answered · admin console · ${100 - Math.round(SEPTEMBER.unanswered / SEPTEMBER.prompts * 100)}% in September`} accent momentum={100 - Math.round(SEPTEMBER.unanswered / SEPTEMBER.prompts * 100)} />
+        <MCard label="Missing sources" value={String(OCTOBER.missingSources)} desc={`Answers the console flags with a missing source · ${SEPTEMBER.missingSources} in September`} momentum={SEPTEMBER.missingSources} />
         <MCard label="Extraction" value={`${(L(M, "os_copy") / OCTOBER.prompts * 100).toFixed(1)}`} desc={`Open Search copies per 100 questions · ${(L("2026-09", "os_copy") / SEPTEMBER.prompts * 100).toFixed(1)} in September`} momentum={L("2026-09", "os_copy") / SEPTEMBER.prompts * 100} />
-        <MCard meta="latency" label="Latency" value={OCTOBER.latency} desc="Average response time · admin console · 25s in September" small momentum={25} />
+        <MCard meta="latency" label="Latency" value={OCTOBER.latency} desc={`Average response time · admin console · ${SEPTEMBER.latency} in September`} small momentum={parseInt(SEPTEMBER.latency, 10)} />
         <MCard meta="csat" label="CSAT" value={OCTOBER.csat} desc={`n=${OCTOBER.csatResponses} · 67% on n=3 in September · too few to read as a rate`} small />
       </div>
       <div style={{ background: BLUE_L, border: `1px solid ${BLUE_M}`, borderRadius: R.md, padding: "10px 14px", fontSize: T.xs, color: BLUE_D, lineHeight: 1.5 }}>
-        ℹ <strong>Faster, but it answers less.</strong> Latency fell from 25s to 14s while the share of questions the console logs as unanswered rose from 46% to 76%, and missing sources doubled. A faster "no answer" is not an improvement. Read the four together every month: a change that moves one and hurts another is a trade-off to decide, not a win. On green chips here, up is good for answer rate and extraction; for missing sources and latency a red chip (down) is the good direction.
+        ℹ <strong>Faster, and coverage held.</strong> Latency fell from 25s to 22s, nine in ten questions got an answer, as in September, and missing sources fell from 27 to 12. Figures restated on Dec 1 from the admin console's recalculated monthly view; the earlier October snapshot (1,771 questions, 76% unanswered) no longer matches it. Read the four together every month: a change that moves one and hurts another is a trade-off to decide, not a win. On green chips here, up is good for answer rate and extraction; for missing sources and latency a red chip (down) is the good direction.
       </div>
 
       {heading("🧪 QA & answer quality (October)")}
@@ -4794,7 +4796,7 @@ function OctoberMonthly() {
         <MCard label="Answer relevance" value="4.1 / 5" desc="How directly the answer addresses the question · lowest of the four headline scores · DeepEval, Nov 6" />
       </div>
       <div style={{ background: AMBER_PALE, border: `1px solid ${BDR}`, borderLeft: `3px solid ${AMBER}`, borderRadius: R.md, padding: "10px 14px", fontSize: T.xs, color: INK2, lineHeight: 1.5 }}>
-        <strong style={{ color: INK }}>Read with care.</strong> The route QA runs on production. The answer-quality scores are preliminary: a local run on a draft set of 30 prepared questions, with provisional thresholds and approval pending. They measure answer quality on known questions, not real usage, so they do not contradict the console's 76% unanswered for October.
+        <strong style={{ color: INK }}>Read with care.</strong> The route QA runs on production. The answer-quality scores are preliminary: a local run on a draft set of 30 prepared questions, with provisional thresholds and approval pending. They measure answer quality on known questions, not real usage,, so they are read next to the console's answer rate (89% in October), not instead of it.
       </div>
 
       {heading("📄 Content Engagement (October)")}
@@ -4881,7 +4883,7 @@ const NOVEMBER = {
   excelDownloads: 0,
   // Consola de admin y encuestas: se cargan a mano al cierre. null = todavia no hay dato.
   csat: "100%", csatResponses: 2, csatAvg: 5.0, // manual: lista de encuestas, 1-18 nov · 2 respuestas (5,5) · top-2 box 2/2 · avg 5.00 · n=2, no es una tasa
-  prompts: null, latency: null, unanswered: null, missingSources: null,
+  prompts: 185, latency: "18s", unanswered: 105, missingSources: 4, // consola de admin, vista mensual del 1-dic-2026 (63 usuarios, 155 sesiones, 185 preguntas). 105 sin respuesta (57%), coincide con el incidente de acceso a los entornos del Banco
   // Paises: usuarios unicos Sin DEV (copy) en knowledgeplatform.iadb.org, 1-30 nov (metrica 1292887714, consulta del 1-dic, cierre). Total 213 = usuarios del mes.
   totalCountries: 30,
   countries: [
@@ -5112,8 +5114,8 @@ function NovemberMonthly() {
       {heading("🤖 Knowledge Assistant — Open Search (November)")}
       <div style={grid(160)}>
         <MCard meta="prompters" label="Prompters (≥1 prompt)" value={String(NOVEMBER.prompters)} desc={`${pctOf(NOVEMBER.prompters, NOVEMBER.users)}% of users reached`} accent momentum={OCTOBER.prompters} />
-        <MCard meta="prompts" label="Prompts sent" value="—" desc={`${pending}: loaded by hand at the close`} />
-        <MCard meta="latency" label="Latency" value="—" desc={`${pending}: loaded by hand at the close`} small />
+        <MCard meta="prompts" label="Prompts sent" value={String(NOVEMBER.prompts)} desc={`${(NOVEMBER.prompts / NOVEMBER.prompters).toFixed(1)} per prompter · admin console`} momentum={OCTOBER.prompts} />
+        <MCard meta="latency" label="Latency" value={NOVEMBER.latency} desc="Average response time · admin console" small momentum={parseInt(OCTOBER.latency, 10)} />
         <MCard label="Highlights" value={String(L(M, "os_highlight"))} desc="Text highlighted in answers · from the ledger" momentum={L(O, "os_highlight")} />
         <MCard label="Copies" value={String(L(M, "os_copy"))} desc="Text copied from answers · from the ledger" momentum={L(O, "os_copy")} />
         <MCard meta="sourceClicks" label="Source panel clicks" value={String(L(M, "os_source_panel"))} desc="Clicks on source panel · from the ledger" momentum={L(O, "os_source_panel")} />
@@ -5126,14 +5128,14 @@ function NovemberMonthly() {
 
       {heading("🛡️ Answer quality guardrails (November)")}
       <div style={grid(160)}>
-        <MCard label="Answer rate" value="—" desc={`${pending} · 24% in October`} accent />
-        <MCard label="Missing sources" value="—" desc={`${pending} · 58 in October`} />
-        <MCard label="Extraction" value="—" desc={`Open Search copies per 100 questions · needs prompts sent · ${L(M, "os_copy")} copies in November`} />
-        <MCard meta="latency" label="Latency" value="—" desc={`${pending} · 14s in October`} small />
+        <MCard label="Answer rate" value={`${100 - Math.round(NOVEMBER.unanswered / NOVEMBER.prompts * 100)}%`} desc={`${NOVEMBER.prompts - NOVEMBER.unanswered} of ${NOVEMBER.prompts} questions answered · admin console · ${100 - Math.round(OCTOBER.unanswered / OCTOBER.prompts * 100)}% in October`} accent momentum={100 - Math.round(OCTOBER.unanswered / OCTOBER.prompts * 100)} />
+        <MCard label="Missing sources" value={String(NOVEMBER.missingSources)} desc={`Answers the console flags with a missing source · ${OCTOBER.missingSources} in October`} momentum={OCTOBER.missingSources} />
+        <MCard label="Extraction" value={`${(L(M, "os_copy") / NOVEMBER.prompts * 100).toFixed(1)}`} desc={`Open Search copies per 100 questions · ${(L("2026-10", "os_copy") / OCTOBER.prompts * 100).toFixed(1)} in October`} momentum={L("2026-10", "os_copy") / OCTOBER.prompts * 100} />
+        <MCard meta="latency" label="Latency" value={NOVEMBER.latency} desc={`Average response time · admin console · ${OCTOBER.latency} in October`} small momentum={parseInt(OCTOBER.latency, 10)} />
         <MCard meta="csat" label="CSAT" value={NOVEMBER.csat} desc={`n=${NOVEMBER.csatResponses} · same as October (100% on n=2) · too few to read as a rate`} small />
       </div>
       <div style={{ background: BLUE_L, border: `1px solid ${BLUE_M}`, borderRadius: R.md, padding: "10px 14px", fontSize: T.xs, color: BLUE_D, lineHeight: 1.5 }}>
-        ℹ <strong>These four come from the admin console, not FullStory.</strong> They are loaded by hand at the close, so they stay empty during the month rather than being estimated. Read them together when they land: October answered faster (14s) but less (24% answered).
+        ℹ <strong>Answers dropped with the access incident.</strong> Only 43% of November questions got an answer (89% in October), while latency improved to 18s and missing sources fell to 4. The drop matches the month's issue with access to the Bank's environments, when Open Search returned no results; read it as the incident, not as the product. Console figures from the recalculated monthly view of Dec 1.
       </div>
 
       {heading("📄 Content Engagement (November)")}
@@ -5180,7 +5182,7 @@ function NovemberMonthly() {
       <div style={{ background: SURF, border: `1px dashed ${BDR}`, borderRadius: R.lg, padding: "16px 20px", fontSize: T.xs, color: INK3, lineHeight: 1.6 }}>
         <strong style={{ color: INK2 }}>November is closed.</strong> It covers Nov 1–30, closed on Dec 1. Countries, pills and the Open Search and pill funnels are read for the full month; the session sweep covers 27 sessions from Nov 1–26; LWA and the LWA funnel are still Nov 1–15.
         <br/><br/><strong style={{ color: INK2 }}>Where the numbers come from.</strong> Users, prompters, onboarding, feedback, search clicks, countries, pills, funnels and LWA are read from FullStory on the Sin DEV segment (LWA removes the team by hand, as in October); sessions count all environments, team included. New users are the cumulative unique users to date minus October's close, read the same day. Highlights, copies, source clicks and pill views come from the ledger (data/kp_ledger.csv, segment Sin DEV (copy)). Frequent and power users use a rolling 28-day window that ends on Nov 30, with the team accounts removed by hand.
-        <br/><br/><strong style={{ color: INK2 }}>Still empty:</strong> prompts sent, latency, answer rate and missing sources (admin console) and retention cohorts. CSAT is loaded by hand from the survey list (two responses so far, both 5 stars). They are loaded at the close, not estimated.
+        <br/><br/><strong style={{ color: INK2 }}>Still empty:</strong> retention cohorts. CSAT is loaded by hand from the survey list (two responses so far, both 5 stars). They are loaded at the close, not estimated.
       </div>
 
     </div>

@@ -8,14 +8,14 @@ export const INSIGHTS = {
     takeaway: "Launch brought volume; the next step is turning visits into a first question.",
     items: [
       { title: "A strong launch, mostly first visits", signal: "584 users, 411 of them new (70%).", soWhat: "Awareness worked. Whether people stay is still unproven.", action: "Track May returning users as the main health metric, not total reach." },
-      { title: "Most visitors don't ask anything", signal: "37% of users sent a prompt; 2 prompts per prompter.", soWhat: "Visitors explore but do not commit to the Assistant.", action: "Put example questions on the home page, tied to real operations." },
+      { title: "Most visitors don't ask anything", signal: "37% of users sent a prompt; 2.5 prompts per prompter.", soWhat: "Visitors explore but do not commit to the Assistant.", action: "Put example questions on the home page, tied to real operations." },
       { title: "Similar projects is the entry point", signal: "Top pill: Similar projects (78 views).", soWhat: "Users come to find precedent before anything else.", action: "Make similar projects the first result after searching an operation." },
     ],
   },
   "2026-05": {
     takeaway: "Fewer users, deeper use: the core audience is forming.",
     items: [
-      { title: "Reach fell, depth rose", signal: "344 users (−41%); prompts per prompter up from 2.0 to 5.1.", soWhat: "Launch curiosity faded; the remaining users are getting real value.", action: "Shift the goal from reach to activating new teams through divisional champions." },
+      { title: "Reach fell, depth rose", signal: "344 users (−41%); prompts per prompter up from 2.5 to 3.7.", soWhat: "Launch curiosity faded; the remaining users are getting real value.", action: "Shift the goal from reach to activating new teams through divisional champions." },
       { title: "Half the audience is returning", signal: "169 returning users, 49% of the month.", soWhat: "There is a stable base to learn from.", action: "Interview 5 returning users to document the jobs the KP does for them." },
       { title: "Satisfaction is solid", signal: "CSAT 82.4%.", soWhat: "Quality is not the barrier to adoption.", action: "Invest in discoverability before adding new features." },
     ],
@@ -23,7 +23,7 @@ export const INSIGHTS = {
   "2026-06": {
     takeaway: "Usage is concentrating in fewer, heavier users.",
     items: [
-      { title: "Heavier use per person", signal: "1,025 prompts; 6.8 per prompter (5.1 in May).", soWhat: "The Assistant fits real work for those who adopt it.", action: "Capture the questions heavy users ask and turn them into templates." },
+      { title: "Steady depth per person", signal: "542 prompts; 3.6 per prompter, as in May (3.7).", soWhat: "Those who adopt the Assistant keep a steady habit.", action: "Capture the questions heavy users ask and turn them into templates." },
       { title: "Onboarding is losing people", signal: "Tour completion fell to 44% (52% in May).", soWhat: "New users leave before reaching value.", action: "Shorten the tour to one step that leads straight to a first question." },
       { title: "Lessons Writing Assistant has no traction", signal: "14 people opened it, none created a lesson.", soWhat: "Inside the KP, the assistant is not part of anyone's workflow.", action: "Place it where lessons are actually written: the reporting cycle." },
     ],
@@ -41,13 +41,13 @@ export const INSIGHTS = {
     items: [
       { title: "Steady base", signal: "271 users; 54% returning.", soWhat: "Usage holds without promotion.", action: "Use August as the baseline to measure any campaign against." },
       { title: "Onboarding recovered", signal: "Tour completion 51% (44% in July).", soWhat: "Recent onboarding changes are working.", action: "Keep the current tour; focus effort on the step after it." },
-      { title: "Deeper conversations", signal: "634 prompts; 5.8 per prompter.", soWhat: "Those who ask, ask more than once.", action: "Make the first question easier; the rest follows." },
+      { title: "Lighter conversations", signal: "256 prompts; 2.3 per prompter (4.3 in July).", soWhat: "People came back to browse more than to ask.", action: "Make the first question easier; the rest follows." },
     ],
   },
   "2026-09": {
     takeaway: "The best activation month so far, while onboarding weakens.",
     items: [
-      { title: "Highest share of users asking", signal: "46% of users sent a prompt; 7 prompts per prompter.", soWhat: "When users reach the Assistant, it delivers.", action: "Remove friction between landing and the first question." },
+      { title: "Highest share of users asking", signal: "46% of users sent a prompt; 3.7 prompts per prompter.", soWhat: "When users reach the Assistant, it delivers.", action: "Remove friction between landing and the first question." },
       { title: "Tour completion dropped", signal: "40% (51% in August).", soWhat: "Fewer new users finish onboarding.", action: "Replace the tour with a contextual first prompt suggestion." },
       { title: "Few new users", signal: "110 new users; 59% returning.", soWhat: "Growth depends on discovery, not on the product.", action: "Reach new users where they already work: divisional channels and reporting tools." },
     ],
@@ -57,7 +57,7 @@ export const INSIGHTS = {
     items: [
       { title: "High retention, low acquisition", signal: "79 new users; 62% of the month were returning.", soWhat: "Visibility is the gap, not the product.", action: "Identify the moments in the workflow where the KP adds the most value and show up there." },
       { title: "Low conversion to a first question", signal: "25% of users sent a prompt (46% in September). Many start by pasting an operation code.", soWhat: "Users arrive with an operation, not a question.", action: "Suggest frequent questions when an operation code is entered." },
-      { title: "Faster, but less coverage", signal: "Latency 14s (25s). 76% of prompts went unanswered; missing sources doubled to 58.", soWhat: "Part is one heavy user, but the content gaps are real.", action: "Use unanswered questions to prioritize which content to add next." },
+      { title: "Faster, and coverage held", signal: "Latency 22s (25s). 89% of questions answered (88% in September); missing sources fell to 12 (27).", soWhat: "Speed improved without losing coverage.", action: "Keep reading the four console guardrails together every month." },
     ],
   },
   "2026-11": {
