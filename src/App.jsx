@@ -3504,28 +3504,32 @@ function Takeaways({ items, style }) {
 FUNNELS.november = {
   openSearch: {
     title: "Open Search",
-    intro: "Someone asks a question in the search box, then takes content away. Unique users, same session, segment Sin DEV. November to date (Nov 1–15).",
+    intro: "Someone asks a question in the search box, then takes content away. Unique users, same session, segment Sin DEV. Full month, Nov 1–30 (funnel 285810872).",
     steps: [
-      { label: "Opens KP", n: 139 },
-      { label: "Runs a search", n: 36, time: "41s" },
-      { label: "Highlights content", n: 8, time: "1m 13s" },
-      { label: "Copies it", n: 5, time: "0.7s" },
+      { label: "Opens KP", n: 213 },
+      { label: "Runs a search", n: 57, time: "29s" },
+      { label: "Highlights content", n: 19, time: "1m 38s" },
+      { label: "Copies it", n: 14, time: "1.2s" },
     ],
-    note: "3.6% end to end (5 of 139) after 15 days. 26% of those who enter run a search, close to October's 28%; 22% of searchers highlight, below October's 37%, and 5 of those 8 copy. Half a month and small numbers: one person moves these rates by several points.",
+    compare: [227, 63, 23, 16],
+    compareLabel: "October (full month)",
+    note: "6.6% end to end (14 of 213), close to October's 7.0%. 27% of those who enter run a search (28% in October), a third of searchers highlight and three in four of those copy. November had an access incident during which Open Search returned no results, so part of the gap after the search is that, not the product.",
   },
   contextual: {
     title: "Contextual search · pills",
-    intro: "Someone opens a pill — Similar Projects, Lessons Learned, Literature, Institutional Documents or Data — then takes content away. Same entry point as above.",
+    intro: "Someone opens a pill — Similar Projects, Lessons Learned, Literature, Institutional Documents or Data — then takes content away. Same entry point as above (funnel 2064499775).",
     steps: [
-      { label: "Opens KP", n: 139 },
-      { label: "Opens a pill", n: 19, time: "57s" },
-      { label: "Highlights content", n: 2, time: "48s" },
-      { label: "Copies it", n: 0 },
+      { label: "Opens KP", n: 213 },
+      { label: "Opens a pill", n: 31, time: "1m 11s" },
+      { label: "Highlights content", n: 8, time: "36s" },
+      { label: "Copies it", n: 3, time: "1.6s" },
     ],
-    note: "14% of those who enter open a pill (19% in October); 2 highlight and nobody copied yet. Same pattern as October: the pills get opened and read, but little is taken away.",
+    compare: [227, 43, 11, 3],
+    compareLabel: "October (full month)",
+    note: "15% of those who enter open a pill (19% in October); 8 highlight and 3 copy, the same 3 as October. The pills are opened and read; very little is taken away.",
   },
   synthesis: [
-    { lead: "Reading the two together.", body: "Both start from the same 139 people. Open Search pulls 26% into a query and the pills 14%. Halfway through the month the first step is close to October; what is weaker is what comes after, with fewer highlights and copies on both surfaces." },
+    { lead: "Reading the two together.", body: "Both start from the same 213 people. Open Search pulls 27% into a query and the pills 15%, both a little below October. Extraction holds: 14 people copied from Open Search (16 in October) and 3 from the pills (3 in October)." },
   ],
 };
 
@@ -4860,13 +4864,14 @@ function OctoberMonthly() {
   );
 }
 
+// Final — full month, segmento Sin DEV (vía Fullstory MCP, cerrado 2026-12-01)
 const NOVEMBER = {
-  through: "2026-11-29",
-  users: 209,               // Sin DEV (sjHJR3590z6j), metric_definition con segmentId, 1-29 nov
-  sessions: 811,            // BhsN9vxRPN7V sin segmento (todos los entornos)
+  through: "2026-11-30",
+  users: 213,               // Sin DEV (sjHJR3590z6j), metric_definition con segmentId, 1-30 nov (cierre)
+  sessions: 846,            // BhsN9vxRPN7V sin segmento (todos los entornos)
   prompters: 57,            // Sin DEV, click A3vpsKJZw0X8
-  first_time: 68,           // control: usuarios Sin DEV desde 2025-12-01 hasta 29-nov (1820) menos hasta 31-oct (1752), misma consulta del dia
-  tourCompletion: 39,       // 39.05 redondeado
+  first_time: 68,           // control: usuarios Sin DEV desde 2025-12-02 hasta 30-nov (1808) menos hasta 31-oct (1740), misma consulta del dia
+  tourCompletion: 39,       // 38.89 redondeado
   thumbsUp: 0,
   thumbsDown: 0,
   promptGalleryClicks: 6,
@@ -4877,11 +4882,11 @@ const NOVEMBER = {
   // Consola de admin y encuestas: se cargan a mano al cierre. null = todavia no hay dato.
   csat: "100%", csatResponses: 2, csatAvg: 5.0, // manual: lista de encuestas, 1-18 nov · 2 respuestas (5,5) · top-2 box 2/2 · avg 5.00 · n=2, no es una tasa
   prompts: null, latency: null, unanswered: null, missingSources: null,
-  // Paises: usuarios unicos Sin DEV (copy) en knowledgeplatform.iadb.org, 1-29 nov (metrica 1292887714, consulta del 30-nov). Total 209 = usuarios del mes.
+  // Paises: usuarios unicos Sin DEV (copy) en knowledgeplatform.iadb.org, 1-30 nov (metrica 1292887714, consulta del 1-dic, cierre). Total 213 = usuarios del mes.
   totalCountries: 30,
   countries: [
-    { name: "United States (HQ)", code: "US", users: 123 },
-    { name: "Argentina", code: "AR", users: 9 },
+    { name: "United States (HQ)", code: "US", users: 126 },
+    { name: "Argentina", code: "AR", users: 10 },
     { name: "Brazil", code: "BR", users: 8 },
     { name: "Costa Rica", code: "CR", users: 8 },
     { name: "Colombia", code: "CO", users: 7 },
@@ -4911,7 +4916,7 @@ const NOVEMBER = {
     { name: "Suriname", code: "SR", users: 1 },
     { name: "Trinidad & Tobago", code: "TT", users: 1 },
   ],
-  // Pills: sesiones unicas con vista de pagina por pill, Sin DEV, 1-29 nov (pageDef 68 LL, 257 Data, 70 Inst. Docs, 69 Lit, 67 SP).
+  // Pills: sesiones unicas con vista de pagina por pill, Sin DEV, 1-30 nov (pageDef 68 LL, 257 Data, 70 Inst. Docs, 69 Lit, 67 SP).
   pills: { lessons: 26, data: 13, institutional: 13, literature: 11, similar: 12 },
   // LWA: personas fuera del equipo en produccion, 1-15 nov; misma receta que octubre (unicos por elemento, equipo descontado a mano).
   // Total org-wide: crear 1, copiar 1, compartir 0, catalogo 0, compartidas 0; la persona no es del equipo.
@@ -4929,10 +4934,10 @@ const WRAPPED_MONTHS = [
   ["2026-09", SEPTEMBER], ["2026-10", OCTOBER], ["2026-11", NOVEMBER],
 ].map(([month, b]) => ({
   month, users: b.users, sessions: b.sessions, first_time: b.first_time ?? null, prompts: b.prompts ?? null, latency: b.latency ? parseInt(b.latency, 10) : null,
-  partial: month === "2026-11", through: month === "2026-11" ? Number(NOVEMBER.through.slice(8)) : null,
+  partial: false, through: null,
 }));
 
-// ── NOVEMBER MONTHLY VIEW (to date) ─────────────────────────
+// ── NOVEMBER MONTHLY VIEW (closed 2026-12-01) ─────────────────────────
 function NovemberMonthly() {
   const M = "2026-11";
   const MCard = (p) => <MonthMetricCard {...p} variant="august" />;
@@ -4966,7 +4971,7 @@ function NovemberMonthly() {
 
       <div style={{ marginBottom: 8, display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: 12, flexWrap: "wrap" }}>
         <div style={{ minWidth: 0, flex: "1 1 320px" }}>
-        <div style={{ fontSize: T.xs, textTransform: "uppercase", letterSpacing: "0.04em", color: INK3, marginBottom: 4 }}>Monthly Report — Month to date</div>
+        <div style={{ fontSize: T.xs, textTransform: "uppercase", letterSpacing: "0.04em", color: INK3, marginBottom: 4 }}>Monthly Report</div>
         <div style={{ fontSize: T.h2, fontWeight: 600, color: INK, letterSpacing: "-0.02em", marginBottom: 4 }}>November 2026 — Nov 1–{day} ({day} of 30 days)</div>
         <div style={{ fontSize: T.sm, color: INK3 }}>IDB Knowledge Platform · Source: FullStory (segment Sin DEV) and the ledger · Updated daily, last complete day: {through}</div>
         </div>
@@ -4974,7 +4979,7 @@ function NovemberMonthly() {
           onClick={() => {
             const P = "pending (loaded at the close)";
             const rows = [
-              ["Metric", "Value"], ["Month", `November 2026 (Nov 1-${day}; month to date, partial)`],
+              ["Metric", "Value"], ["Month", `November 2026 (Nov 1-${day}; closed)`],
               ["Users reached", NOVEMBER.users], ["Sessions", NOVEMBER.sessions], ["Prompters", NOVEMBER.prompters],
               ["New users", NOVEMBER.first_time], ["Returning users", returning], ["Tour completion %", NOVEMBER.tourCompletion + "%"],
               ["Avg. active time (s)", snapshotAt("avg_active_time_s", M)], ["Frequent users (28 days)", snapshotAt("frequent_users", M)], ["Power users (28 days)", snapshotAt("power_users", M)],
@@ -5010,7 +5015,7 @@ function NovemberMonthly() {
 
       <div style={{ background: NAVY, borderRadius: R.lg, padding: "16px 20px" }}>
         <div style={{ fontSize: T.micro, textTransform: "uppercase", letterSpacing: "0.04em", color: ON_DARK_2, marginBottom: 14 }}>
-          Cumulative totals — Sep 1, 2025 to {through}, 2026 · month to date (October close + November)
+          Cumulative totals — Sep 1, 2025 to {through}, 2026 · November close (October close + November)
         </div>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(120px, 1fr))", gap: 16 }}>
           {[
@@ -5094,7 +5099,7 @@ function NovemberMonthly() {
         </div>
       </div>
 
-      {heading("🔍 Contextual Search (November · to date)")}
+      {heading("🔍 Contextual Search (November)")}
       <div style={grid(200)}>
         <MCard meta="pillPageviews" label="Queries (pill views)" value={String(L(M, "cs_queries"))} desc="Total visits across all contextual search pills · from the ledger" accent />
         <MCard meta="categoryUsers" label="Users in a category" value={String(snapshotAt("cs_category_users", M))} desc="People who opened at least one knowledge category · month so far · from the ledger" />
@@ -5103,7 +5108,7 @@ function NovemberMonthly() {
         <MCard label={<>Least used pill —<br/>Literature</>} value={String(NOVEMBER.pills.literature)} desc={`Similar Projects ${NOVEMBER.pills.similar} · sessions · live via MCP`} small />
       </div>
 
-      {heading("🤖 Knowledge Assistant — Open Search (November · to date)")}
+      {heading("🤖 Knowledge Assistant — Open Search (November)")}
       <div style={grid(160)}>
         <MCard meta="prompters" label="Prompters (≥1 prompt)" value={String(NOVEMBER.prompters)} desc={`${pctOf(NOVEMBER.prompters, NOVEMBER.users)}% of users reached`} accent />
         <MCard meta="prompts" label="Prompts sent" value="—" desc={`${pending}: loaded by hand at the close`} />
@@ -5118,7 +5123,7 @@ function NovemberMonthly() {
         <MCard meta="newSearch" label="New Search clicks" value={String(NOVEMBER.newSearchClicks)} />
       </div>
 
-      {heading("🛡️ Answer quality guardrails (November · to date)")}
+      {heading("🛡️ Answer quality guardrails (November)")}
       <div style={grid(160)}>
         <MCard label="Answer rate" value="—" desc={`${pending} · 24% in October`} accent />
         <MCard label="Missing sources" value="—" desc={`${pending} · 58 in October`} />
@@ -5130,15 +5135,15 @@ function NovemberMonthly() {
         ℹ <strong>These four come from the admin console, not FullStory.</strong> They are loaded by hand at the close, so they stay empty during the month rather than being estimated. Read them together when they land: October answered faster (14s) but less (24% answered).
       </div>
 
-      {heading("📄 Content Engagement (November · to date)")}
+      {heading("📄 Content Engagement (November)")}
       <ContentEngagementCard
         rows={engagementRows(M, downloads)}
-        note={`Downloads: ${NOVEMBER.wordDownloads} Word · ${NOVEMBER.excelDownloads} Excel. Month to date.`}
+        note={`Downloads: ${NOVEMBER.wordDownloads} Word · ${NOVEMBER.excelDownloads} Excel. Full month.`}
       />
 
       <div style={{ borderTop: `2px solid ${BDR}`, margin: "8px 0" }} />
 
-      {heading("📝 Lessons Writing Assistant — LWA (November · to date)")}
+      {heading("📝 Lessons Writing Assistant — LWA (November)")}
       <div style={grid(160)}>
         <MCard meta="lessonsGenerated" label="Created a lesson" value={String(NOVEMBER.lwa.creators)} desc="People outside the team who wrote at least one lesson · live via MCP" accent />
         <MCard meta="lwaCopy" label="Copied one out" value={String(NOVEMBER.lwa.copied)} desc="People outside the team who took the generated lesson away · live via MCP" />
@@ -5156,9 +5161,9 @@ function NovemberMonthly() {
 
       <div style={{ borderTop: `2px solid ${BDR}`, margin: "8px 0" }} />
 
-      <div style={{ fontSize: T.xs, textTransform: "uppercase", letterSpacing: "0.04em", color: INK2, fontWeight: 500, marginBottom: 4 }}>Signals — November to date</div>
+      <div style={{ fontSize: T.xs, textTransform: "uppercase", letterSpacing: "0.04em", color: INK2, fontWeight: 500, marginBottom: 4 }}>Signals — November (closed)</div>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 10 }}>
-        {signal("Reach is on October's pace", `${NOVEMBER.users} users and ${NOVEMBER.sessions} sessions in ${day} days, ${NOVEMBER.first_time} of them first-timers. October closed at ${OCTOBER.users} users for the whole month; November should pass it at the close.`)}
+        {signal("Reach passes October", `${NOVEMBER.users} users and ${NOVEMBER.sessions} sessions, ${NOVEMBER.first_time} of them first-timers. October closed at ${OCTOBER.users} users and ${OCTOBER.first_time} first-timers: more people came back, fewer arrived for the first time.`)}
         {signal("Searching holds; taking content away does not", `${NOVEMBER.prompters} people searched in Open Search, with ${L(M, "os_highlight")} highlights and ${L(M, "os_copy")} copies. In the pills, ${snapshotAt("cs_category_users", M)} people opened one and only ${L(M, "cs_copy")} copy was made.`)}
         {signal(`Penetration reaches ${penetration}%`, `${cumUsers.toLocaleString("en-US")} cumulative users — October's close of 2,132 plus ${NOVEMBER.first_time} first-timers. ${snapshotAt("cs_category_users_cum", M)} people have opened a knowledge category since October 2025, ${snapshotAt("cs_category_users", M)} of them this month.`)}
         {signal("New questions, same walls", "27 sessions read: people ask how the Bank works and want files or lists, and hit the same sign-in errors and repeated tour as before. See the qualitative section below.")}
@@ -5166,14 +5171,14 @@ function NovemberMonthly() {
 
       <div style={{ background: SURF, border: `1px solid ${BDR}`, borderRadius: R.lg, boxShadow: SHADOW, padding: "16px 20px" }}>
         <div style={{ fontSize: T.micro, textTransform: "uppercase", letterSpacing: "0.04em", color: INK3, marginBottom: 6 }}>Retention by cohort</div>
-        <div style={{ fontSize: T.sm, color: INK2, lineHeight: 1.5 }}>Lands at the close. The November column counts who came back during the month; with half the month gone it would undercount every cohort, so it is not shown until Nov 30 is complete.</div>
+        <div style={{ fontSize: T.sm, color: INK2, lineHeight: 1.5 }}>Pending. The November column of each cohort was not computed in this close; it lands in the next update. The October table, in the October view, remains the latest complete read.</div>
       </div>
 
       <QualitativeSection q={QUALITATIVE.november} />
 
       <div style={{ background: SURF, border: `1px dashed ${BDR}`, borderRadius: R.lg, padding: "16px 20px", fontSize: T.xs, color: INK3, lineHeight: 1.6 }}>
-        <strong style={{ color: INK2 }}>Month to date, {day} days in.</strong> November is partial: it covers Nov 1–{day}, complete days only, and {(() => { const w = Array.from({ length: day }, (_, i) => i + 1).filter((d) => [0, 6].includes(new Date(Date.UTC(2026, 10, d)).getUTCDay())); return `${w.length} of those (Nov ${w.length > 1 ? w.slice(0, -1).join(", ") + " and " + w[w.length - 1] : w[0]}) fell on a weekend`; })()}. It is not compared with October's full month, and at this size a single person moves a card, so read it as a first signal. The cards and the cumulative totals are refreshed every day; countries and pills were read for Nov 1–26, the session sweep covers 27 sessions from Nov 1–26, and funnels and LWA are still Nov 1–15.
-        <br/><br/><strong style={{ color: INK2 }}>Where the numbers come from.</strong> Users, prompters, onboarding, feedback, search clicks, countries, pills, funnels and LWA are read from FullStory on the Sin DEV segment (LWA removes the team by hand, as in October); sessions count all environments, team included. New users are the cumulative unique users to date minus October's close, read the same day. Highlights, copies, source clicks and pill views come from the ledger (data/kp_ledger.csv, segment Sin DEV (copy)). Frequent and power users use a rolling 28-day window that ends on Nov {day}, with the team accounts removed by hand.
+        <strong style={{ color: INK2 }}>November is closed.</strong> It covers Nov 1–30, closed on Dec 1. Countries, pills and the Open Search and pill funnels are read for the full month; the session sweep covers 27 sessions from Nov 1–26; LWA and the LWA funnel are still Nov 1–15.
+        <br/><br/><strong style={{ color: INK2 }}>Where the numbers come from.</strong> Users, prompters, onboarding, feedback, search clicks, countries, pills, funnels and LWA are read from FullStory on the Sin DEV segment (LWA removes the team by hand, as in October); sessions count all environments, team included. New users are the cumulative unique users to date minus October's close, read the same day. Highlights, copies, source clicks and pill views come from the ledger (data/kp_ledger.csv, segment Sin DEV (copy)). Frequent and power users use a rolling 28-day window that ends on Nov 30, with the team accounts removed by hand.
         <br/><br/><strong style={{ color: INK2 }}>Still empty:</strong> prompts sent, latency, answer rate and missing sources (admin console) and retention cohorts. CSAT is loaded by hand from the survey list (two responses so far, both 5 stars). They are loaded at the close, not estimated.
       </div>
 
@@ -5383,7 +5388,7 @@ function App() {
   const [launchOpen, setLaunchOpen] = useState(false);
 
   const MONTHS = [
-    { id: "november",  label: "November 2026 · to date" },
+    { id: "november",  label: "November 2026" },
     { id: "october",   label: "October 2026" },
     { id: "september", label: "September 2026" },
     { id: "august",  label: "August 2026" },
