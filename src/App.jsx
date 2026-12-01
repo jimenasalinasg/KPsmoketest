@@ -4940,7 +4940,8 @@ const WRAPPED_MONTHS = [
 // ── NOVEMBER MONTHLY VIEW (closed 2026-12-01) ─────────────────────────
 function NovemberMonthly() {
   const M = "2026-11";
-  const MCard = (p) => <MonthMetricCard {...p} variant="august" />;
+  const MCard = (p) => <MonthMetricCard {...p} variant="august" momentumLabel="October" />;
+  const O = "2026-10", octReturning = OCTOBER.users - OCTOBER.first_time;
   const through = new Date(`${NOVEMBER.through}T00:00:00Z`).toLocaleString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
   const day = Number(NOVEMBER.through.slice(8));
   const cumUsers = snapshotAt("unique_users", M), cumSessions = snapshotAt("sessions", M), cumPrompters = snapshotAt("prompters", M);
@@ -5032,12 +5033,12 @@ function NovemberMonthly() {
         </div>
       </div>
 
-      {heading("📊 General Usability (November · to date)", { marginTop: 8 })}
+      {heading("📊 General Usability (November)", { marginTop: 8 })}
       <div style={grid(160)}>
-        <MCard meta="users" label="Users reached" value={String(NOVEMBER.users)} desc="Unique people who used KP so far in November" accent />
-        <MCard meta="prompters" label="Prompters (≥1 prompt)" value={String(NOVEMBER.prompters)} desc={`${pctOf(NOVEMBER.prompters, NOVEMBER.users)}% of users reached`} accent />
-        <MCard meta="firstTime" label="New users" value={String(NOVEMBER.first_time)} desc={`First-time visitors · other ${returning} are returning from prior months`} />
-        <MCard meta="returningUsers" label="Returning users" value={String(returning)} desc={`${pctOf(returning, NOVEMBER.users)}% of users reached · already knew KP before November`} />
+        <MCard meta="users" label="Users reached" value={String(NOVEMBER.users)} desc="Unique people who used KP in November" accent momentum={OCTOBER.users} />
+        <MCard meta="prompters" label="Prompters (≥1 prompt)" value={String(NOVEMBER.prompters)} desc={`${pctOf(NOVEMBER.prompters, NOVEMBER.users)}% of users reached`} accent momentum={OCTOBER.prompters} />
+        <MCard meta="firstTime" label="New users" value={String(NOVEMBER.first_time)} desc={`First-time visitors · other ${returning} are returning from prior months`} momentum={OCTOBER.first_time} />
+        <MCard meta="returningUsers" label="Returning users" value={String(returning)} desc={`${pctOf(returning, NOVEMBER.users)}% of users reached · already knew KP before November`} momentum={octReturning} />
         <div style={{ background: BLUE_L, border: `1px solid ${BLUE_M}`, borderRadius: R.lg, padding: "16px 18px" }}>
           <div style={{ fontSize: T.micro, textTransform: "uppercase", letterSpacing: "0.04em", color: BLUE_D, marginBottom: 8 }}>Penetration</div>
           <div style={{ fontSize: T.kpi, fontWeight: 600, color: BLUE_D, letterSpacing: "-0.03em", lineHeight: 1, marginBottom: 10 }}>{Math.round(NOVEMBER.users/BID_TOTAL*100*10)/10}%</div>
@@ -5047,13 +5048,13 @@ function NovemberMonthly() {
           <div style={{ fontSize: T.micro, color: BLUE, display: "flex", justifyContent: "space-between", marginBottom: 4 }}>
             <span>{NOVEMBER.users} users</span><span>{BID_TOTAL.toLocaleString("en-US")} total</span>
           </div>
-          <div style={{ fontSize: T.micro, color: BLUE, lineHeight: 1.4 }}>Share of all IDB staff & consultants · month so far</div>
+          <div style={{ fontSize: T.micro, color: BLUE, lineHeight: 1.4 }}>Share of all IDB staff & consultants · November</div>
         </div>
-        <MCard meta="tourCompletion" label="% Onboarding completed" value={`${NOVEMBER.tourCompletion}%`} desc="Users who finished the tour" />
-        <MCard meta="sessions" label="Sessions" value={String(NOVEMBER.sessions)} desc="Total for the month so far" />
-        <MCard meta="activeTime" label="Avg. active time" value={`${snapshotAt("avg_active_time_s", M).toFixed(1)} s`} desc="Per page view · month so far" />
-        <MCard meta="frequentUsers" label="Frequent users" value={String(snapshotAt("frequent_users", M))} desc={`≥4 visits in the 28 days up to Nov ${day}`} />
-        <MCard meta="powerUsers" label="Power users" value={String(snapshotAt("power_users", M))} desc={`≥8 visits in the 28 days up to Nov ${day}`} />
+        <MCard meta="tourCompletion" label="% Onboarding completed" value={`${NOVEMBER.tourCompletion}%`} desc="Users who finished the tour" momentum={OCTOBER.tourCompletion} />
+        <MCard meta="sessions" label="Sessions" value={String(NOVEMBER.sessions)} desc="Total for the month" momentum={OCTOBER.sessions} />
+        <MCard meta="activeTime" label="Avg. active time" value={`${snapshotAt("avg_active_time_s", M).toFixed(1)} s`} desc="Per page view · November" momentum={snapshotAt("avg_active_time_s", O)} />
+        <MCard meta="frequentUsers" label="Frequent users" value={String(snapshotAt("frequent_users", M))} desc={`≥4 visits in the 28 days up to Nov ${day}`} momentum={snapshotAt("frequent_users", O)} />
+        <MCard meta="powerUsers" label="Power users" value={String(snapshotAt("power_users", M))} desc={`≥8 visits in the 28 days up to Nov ${day}`} momentum={snapshotAt("power_users", O)} />
       </div>
 
       {/* Geo */}
@@ -5101,33 +5102,33 @@ function NovemberMonthly() {
 
       {heading("🔍 Contextual Search (November)")}
       <div style={grid(200)}>
-        <MCard meta="pillPageviews" label="Queries (pill views)" value={String(L(M, "cs_queries"))} desc="Total visits across all contextual search pills · from the ledger" accent />
-        <MCard meta="categoryUsers" label="Users in a category" value={String(snapshotAt("cs_category_users", M))} desc="People who opened at least one knowledge category · month so far · from the ledger" />
-        <MCard label="Global Search events" value={String(chips + searchBar)} desc={`Chips ${chips} · search bar ${searchBar} · from the ledger`} />
+        <MCard meta="pillPageviews" label="Queries (pill views)" value={String(L(M, "cs_queries"))} desc="Total visits across all contextual search pills · from the ledger" accent momentum={L(O, "cs_queries")} />
+        <MCard meta="categoryUsers" label="Users in a category" value={String(snapshotAt("cs_category_users", M))} desc="People who opened at least one knowledge category · November · from the ledger" momentum={snapshotAt("cs_category_users", O)} />
+        <MCard label="Global Search events" value={String(chips + searchBar)} desc={`Chips ${chips} · search bar ${searchBar} · from the ledger`} momentum={L(O, "cs_chips") + L(O, "cs_search_bar")} />
         <MCard label="Most used pill — Lessons Learned" value={String(NOVEMBER.pills.lessons)} desc={`Data ${NOVEMBER.pills.data} · Institutional Documents ${NOVEMBER.pills.institutional} · sessions · live via MCP`} small />
         <MCard label={<>Least used pill —<br/>Literature</>} value={String(NOVEMBER.pills.literature)} desc={`Similar Projects ${NOVEMBER.pills.similar} · sessions · live via MCP`} small />
       </div>
 
       {heading("🤖 Knowledge Assistant — Open Search (November)")}
       <div style={grid(160)}>
-        <MCard meta="prompters" label="Prompters (≥1 prompt)" value={String(NOVEMBER.prompters)} desc={`${pctOf(NOVEMBER.prompters, NOVEMBER.users)}% of users reached`} accent />
+        <MCard meta="prompters" label="Prompters (≥1 prompt)" value={String(NOVEMBER.prompters)} desc={`${pctOf(NOVEMBER.prompters, NOVEMBER.users)}% of users reached`} accent momentum={OCTOBER.prompters} />
         <MCard meta="prompts" label="Prompts sent" value="—" desc={`${pending}: loaded by hand at the close`} />
         <MCard meta="latency" label="Latency" value="—" desc={`${pending}: loaded by hand at the close`} small />
-        <MCard label="Highlights" value={String(L(M, "os_highlight"))} desc="Text highlighted in answers · from the ledger" />
-        <MCard label="Copies" value={String(L(M, "os_copy"))} desc="Text copied from answers · from the ledger" />
-        <MCard meta="sourceClicks" label="Source panel clicks" value={String(L(M, "os_source_panel"))} desc="Clicks on source panel · from the ledger" />
+        <MCard label="Highlights" value={String(L(M, "os_highlight"))} desc="Text highlighted in answers · from the ledger" momentum={L(O, "os_highlight")} />
+        <MCard label="Copies" value={String(L(M, "os_copy"))} desc="Text copied from answers · from the ledger" momentum={L(O, "os_copy")} />
+        <MCard meta="sourceClicks" label="Source panel clicks" value={String(L(M, "os_source_panel"))} desc="Clicks on source panel · from the ledger" momentum={L(O, "os_source_panel")} />
         <MCard label="Response feedback" value={`👍 ${NOVEMBER.thumbsUp} · 👎 ${NOVEMBER.thumbsDown}`} desc="AI responses rated" small />
         <MCard meta="csat" label="CSAT" value={NOVEMBER.csat} desc={`Top-2 box, ${NOVEMBER.csatResponses} of ${NOVEMBER.csatResponses} responses · avg ${NOVEMBER.csatAvg.toFixed(2)} ★ · survey list · n=${NOVEMBER.csatResponses} is far too small to read as a rate`} small />
-        <MCard meta="promptGallery" label="Prompt Gallery clicks" value={String(NOVEMBER.promptGalleryClicks)} />
-        <MCard meta="recentSearch" label="Recent Search clicks" value={String(NOVEMBER.recentSearchClicks)} />
-        <MCard meta="newSearch" label="New Search clicks" value={String(NOVEMBER.newSearchClicks)} />
+        <MCard meta="promptGallery" label="Prompt Gallery clicks" value={String(NOVEMBER.promptGalleryClicks)} momentum={OCTOBER.promptGalleryClicks} />
+        <MCard meta="recentSearch" label="Recent Search clicks" value={String(NOVEMBER.recentSearchClicks)} momentum={OCTOBER.recentSearchClicks} />
+        <MCard meta="newSearch" label="New Search clicks" value={String(NOVEMBER.newSearchClicks)} momentum={OCTOBER.newSearchClicks} />
       </div>
 
       {heading("🛡️ Answer quality guardrails (November)")}
       <div style={grid(160)}>
         <MCard label="Answer rate" value="—" desc={`${pending} · 24% in October`} accent />
         <MCard label="Missing sources" value="—" desc={`${pending} · 58 in October`} />
-        <MCard label="Extraction" value="—" desc={`Open Search copies per 100 questions · needs prompts sent · ${L(M, "os_copy")} copies so far`} />
+        <MCard label="Extraction" value="—" desc={`Open Search copies per 100 questions · needs prompts sent · ${L(M, "os_copy")} copies in November`} />
         <MCard meta="latency" label="Latency" value="—" desc={`${pending} · 14s in October`} small />
         <MCard meta="csat" label="CSAT" value={NOVEMBER.csat} desc={`n=${NOVEMBER.csatResponses} · same as October (100% on n=2) · too few to read as a rate`} small />
       </div>
