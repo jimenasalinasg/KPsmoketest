@@ -76,6 +76,10 @@ Al cerrar octubre: el bloque `OCTOBER` pasa a ser el cierre y se agrega el de no
 
 Misma receta que octubre con el bloque `NOVEMBER` y la vista `NovemberMonthly` de `src/App.jsx`, y el mes `2026-11` en el ledger. Los acumulados se anclan en el cierre de octubre (2,132 usuarios, 18,358 sesiones, 950 prompters, 440 en categoria). La pestana empieza corta (sin LWA, paises, embudos, otros eventos de Contextual, consola, retencion, CSAT ni cualitativo) y va ganando secciones; al cierre de noviembre pasa a ser el cierre y se agrega diciembre.
 
+### Diciembre al dia
+
+Misma receta con el bloque `DECEMBER` y la vista `DecemberMonthly` de `src/App.jsx`, y el mes `2026-12` en el ledger. Los acumulados se anclan en el cierre de noviembre (2,200 usuarios, 19,204 sesiones, 967 prompters). Es la vista por defecto. Empieza corta (usuarios, prompters, nuevos, recurrentes, sesiones, pill views, highlights) y va ganando secciones; la consola entra al cierre. KP Wrapped sigue cerrado a noviembre.
+
 ### Usuarios, prompters y sesiones del mes (regla desde el 4-nov-2026)
 
 - **Usuarios** y **prompters** del mes van sobre Sin DEV: `compute_metric` con `metric_definition` (usuarios: `event {}`, unicos;
