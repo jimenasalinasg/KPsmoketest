@@ -1,7 +1,7 @@
 // Libreria de casos de uso de la KP. Copia anonimizada (ciudades -> pais, sin usuarios de FullStory) de la libreria viva
 // https://claude.ai/artifact/S5fLcxQ53vwipqURY1svag, leida el 9-nov-2026 (documento library/state, version 9).
 // Para actualizar: volver a leer esa libreria, anonimizar igual (repo PUBLICO: sin nombres, correos ni ciudades) y reemplazar CASES.
-export const SNAPSHOT = { date: "2026-11-09", source: "https://claude.ai/artifact/S5fLcxQ53vwipqURY1svag" };
+export const SNAPSHOT = { date: "2026-12-03", source: "https://claude.ai/artifact/S5fLcxQ53vwipqURY1svag" };
 export const MODES = {
   consulta:    { label: "Consulta",    long: "Consulta — lookup y precisión" , icon: "🔍" },
   analisis:    { label: "Análisis",    long: "Análisis — comparar y entender por qué" , icon: "🔬" },
@@ -34,6 +34,16 @@ export const RECOS = [
  },
  {
   "kind": "Big bet",
+  "name": "Normativa y procesos del Banco como fuente oficial",
+  "note": "Nuevo en diciembre. 3 casos confirmados (s14, s32, s54) y 6 sesiones de noviembre que preguntan por reglas del propio Banco: adquisiciones, Procure+, indicadores del Impact Framework, cambios de Representante. Decidir si políticas y guías entran en el alcance; si entran, responder con el documento oficial vigente.",
+  "refs": [
+   "s54",
+   "s14",
+   "s32"
+  ]
+ },
+ {
+  "kind": "Big bet",
   "name": "Recibir contexto largo (documentos, notas), no solo prompts cortos",
   "note": "10 casos en Integración: pegan bloques de TOR, copian fuentes encontradas, describen objetivos de negocio largos. El usuario trae su contexto: la KP debe recibirlo y trabajar sobre él.",
   "refs": [
@@ -45,8 +55,21 @@ export const RECOS = [
  },
  {
   "kind": "Quick win",
+  "name": "Cuando piden un archivo o una lista, entregarlo primero",
+  "note": "Nuevo en diciembre. 6 casos confirmados (s24, s35, s37, s45, s49, s50), reforzados por 5 sesiones de noviembre: plantilla de TOR, PDF firmados, evaluaciones de OVE, cooperaciones técnicas de una agencia. Responder con enlaces o una tabla, y decir claramente cuando la lista no se puede armar.",
+  "refs": [
+   "s45",
+   "s49",
+   "s50",
+   "s37",
+   "s24",
+   "s35"
+  ]
+ },
+ {
+  "kind": "Quick win",
   "name": "Asistente de reformulación cuando la respuesta no satisface",
-  "note": "4 casos confirmados: copian parte del query, amplían o acotan, iteran 3+ veces. Oportunidad: sugerir «¿Quisiste decir…?» o variantes más amplias o más acotadas automáticas.",
+  "note": "4 casos confirmados: copian parte del query, amplían o acotan, iteran 3+ veces. Oportunidad: sugerir «¿Quisiste decir…?» o variantes más amplias o más acotadas automáticas. Nueva hipótesis en noviembre: repetir en inglés una pregunta hecha en español (s57).",
   "refs": [
    "s47",
    "s19",
@@ -56,15 +79,24 @@ export const RECOS = [
  },
  {
   "kind": "Quick win",
+  "name": "Reconocer unidades y siglas de instrumento en la búsqueda (BID Lab, PBR, PBL)",
+  "note": "Nuevo en diciembre. 2 casos confirmados (s55, s56), con 6 sesiones de noviembre: lo que buscan no es un filtro, prueban el buscador de proyectos, no encuentran y pasan al Assistant o navegan a mano.",
+  "refs": [
+   "s55",
+   "s56"
+  ]
+ },
+ {
+  "kind": "Quick win",
   "name": "Autocompletar códigos de operación (ESW, PN-L1153…)",
-  "note": "Ancla de búsqueda más frecuente en Consulta. 3 casos confirmados. No exploran, recuperan directo.",
+  "note": "Ancla de búsqueda más frecuente en Consulta. 3 casos confirmados. No exploran, recuperan directo. Encaja con lo observado todo el año: 561 operaciones distintas consultadas.",
   "refs": [
    "s36",
    "s45"
   ]
  }
 ];
-export const RECOS_FOOT = "Ya implementado: comparación estructurada (tablas), trazabilidad (enlace a fuente) y exportación como flujo de primera clase (.docx, Excel, listados). A vigilar: «revisor transversal» (2 confirmados) y preferencia por navegación estructurada sobre chat cuando el usuario ya sabe qué proyecto buscar (s48, 1 confirmado).";
+export const RECOS_FOOT = "Ya implementado: comparación estructurada (tablas), trazabilidad (enlace a fuente) y exportación como flujo de primera clase (.docx, Excel, listados). A vigilar: «revisor transversal» (2 confirmados), preferencia por navegación estructurada sobre chat cuando el usuario ya sabe qué proyecto buscar (s48, 1 confirmado) y preguntas repetidas en inglés (s57, hipótesis). Actualizado el 3-dic-2026 con el barrido de noviembre (27 sesiones, 1 al 26 nov).";
 export const CASES = [
  {
   "id": "s48",
@@ -98,7 +130,7 @@ export const CASES = [
   "surface": "assistant",
   "tag": "consulta",
   "title": "Piden la última versión de una plantilla o formato institucional (ej. TOR en Word para consultores PEC) esperando que la KP la entregue directamente, no solo la encuentre.",
-  "evidence": "Sesión real (nov 2026, Jamaica, con screenshot): primero pide \"the most [recent] term of reference template in Word… for a PEC consultant\", abre tres referencias y reformula a \"TOR template in word format for PEC consultants\". La KP responde con una síntesis de varios TOR (formatos de entrega en Word/PDF/PowerPoint, objetivos de la consultoría PEC en SU-G1001, SU-L1039 y SU-L1055, informe inicial a una semana de la firma) en vez de entregar la plantilla. Busca el archivo listo para usar, no una explicación de qué contienen los TOR.",
+  "evidence": "Sesión real (nov 2026, Jamaica, con screenshot): primero pide \"the most [recent] term of reference template in Word… for a PEC consultant\", abre tres referencias y reformula a \"TOR template in word format for PEC consultants\". La KP responde con una síntesis de varios TOR (formatos de entrega en Word/PDF/PowerPoint, objetivos de la consultoría PEC en SU-G1001, SU-L1039 y SU-L1055, informe inicial a una semana de la firma) en vez de entregar la plantilla. Busca el archivo listo para usar, no una explicación de qué contienen los TOR. Refuerzo de noviembre (barrido del 1 al 26 nov 2026, 5 sesiones de Jamaica, EE. UU., Brasil y Colombia): piden una plantilla de TOR en Word, los PDF firmados de un convenio, las evaluaciones de OVE de un país, todas las cooperaciones técnicas de una agencia ejecutora o el listado de productos de conocimiento de un país, y la respuesta describe en vez de listar o enlazar. Parte coincide con el incidente de accesos de noviembre, cuando Open Search no devolvía resultados.",
   "status": "confirmado",
   "date": "2026-11-12"
  },
@@ -530,16 +562,25 @@ export const CASES = [
   "surface": "assistant",
   "tag": "consulta",
   "title": "Personal de áreas corporativas pregunta por procesos internos del Banco (adquisiciones corporativas, procurement, responsabilidad social), no por operaciones con países.",
-  "evidence": "Confirmado en 3 sesiones del 4 al 10 de nov 2026 (Nicaragua y EE. UU.): \"¿Puedes ayudarme sobre adquisiciones corporativas?\" y luego \"¿Puedes revisar un proceso de adquisiciones corporativas…?\"; \"¿cuál es la web de Procure+?\"; \"I want to know about our efforts in Corporate Social [Responsibility]\". Es un público distinto al de operaciones, que llega al Assistant sin pasar por las pills.",
+  "evidence": "Confirmado en 3 sesiones del 4 al 10 de nov 2026 (Nicaragua y EE. UU.): \"¿Puedes ayudarme sobre adquisiciones corporativas?\" y luego \"¿Puedes revisar un proceso de adquisiciones corporativas…?\"; \"¿cuál es la web de Procure+?\"; \"I want to know about our efforts in Corporate Social [Responsibility]\". Es un público distinto al de operaciones, que llega al Assistant sin pasar por las pills. Refuerzo de noviembre (barrido de 27 sesiones, 1 al 26 nov 2026): 6 sesiones (Nicaragua, EE. UU., Haití y Brasil) preguntan por reglas del propio Banco: adquisiciones, Procure+, responsabilidad social corporativa, si un proyecto debe llevar indicadores del Impact Framework, qué hacer cuando cambia un Representante o jefe de operaciones e indicadores de resultado de ejemplo para un sector. Van directo al Assistant.",
   "status": "confirmado",
   "date": "2026-11-11"
+ },
+ {
+  "id": "s57",
+  "surface": "assistant",
+  "tag": "transversal",
+  "title": "Preguntan en español, no obtienen una respuesta útil y repiten la misma pregunta en inglés.",
+  "evidence": "Una sesión del 16 al 26 nov 2026 (Haití): la pregunta en español no da una respuesta útil y la persona pega la misma pregunta traducida al inglés. Un solo caso: queda como hipótesis hasta verlo de nuevo.",
+  "status": "hipotesis",
+  "date": "2026-12-03"
  },
  {
   "id": "s55",
   "surface": "assistant",
   "tag": "consulta",
   "title": "Buscan la cartera de una unidad del Grupo BID (por ejemplo BID Lab) que no aparece como filtro en la navegación por división o sector.",
-  "evidence": "Confirmado en 2 sesiones del 10 nov 2026 (EE. UU. y Costa Rica): una escribe \"IDB Lab\" en el buscador de proyectos, prueba filtros de división e instrumento, los limpia y pasa al Assistant con \"IDB Lab projects\"; la otra pregunta \"qué proyectos relacionados con BID Lab se encuentran…\". La navegación estructurada no les da esa vista.",
+  "evidence": "Confirmado en 2 sesiones del 10 nov 2026 (EE. UU. y Costa Rica): una escribe \"IDB Lab\" en el buscador de proyectos, prueba filtros de división e instrumento, los limpia y pasa al Assistant con \"IDB Lab projects\"; la otra pregunta \"qué proyectos relacionados con BID Lab se encuentran…\". La navegación estructurada no les da esa vista. Refuerzo del 16 al 26 nov 2026 (Colombia y Paraguay): escriben un país y un año en el buscador de proyectos, esperan, lo borran y navegan por año; otra persona prueba los códigos de instrumento uno por uno como filtro.",
   "status": "confirmado",
   "date": "2026-11-11"
  },
