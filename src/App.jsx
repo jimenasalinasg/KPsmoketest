@@ -4927,11 +4927,11 @@ const NOVEMBER = {
 
 // ── DECEMBER 2026 (month to date). Misma receta que noviembre; anclas = cierre de noviembre (2,200 usuarios, 19,204 sesiones, 967 prompters).
 const DECEMBER = {
-  through: "2026-12-03",
-  users: 40,                // Sin DEV (sjHJR3590z6j), metric_definition con segmentId, 1-3 dic
-  sessions: 92,             // BhsN9vxRPN7V sin segmento (todos los entornos)
-  prompters: 7,             // Sin DEV, click A3vpsKJZw0X8
-  first_time: 10,           // control: usuarios Sin DEV desde 2025-12-05 hasta 3-dic (1799) menos hasta 30-nov (1789), misma consulta del dia
+  through: "2026-12-04",
+  users: 53,                // Sin DEV (sjHJR3590z6j), metric_definition con segmentId, 1-4 dic
+  sessions: 123,             // BhsN9vxRPN7V sin segmento (todos los entornos)
+  prompters: 9,             // Sin DEV, click A3vpsKJZw0X8
+  first_time: 18,           // control: usuarios Sin DEV desde 2025-12-06 hasta 4-dic (1806) menos hasta 30-nov (1788), misma consulta del dia
   prompts: null, latency: null, unanswered: null, missingSources: null, // consola de admin: se cargan al cierre
 };
 
