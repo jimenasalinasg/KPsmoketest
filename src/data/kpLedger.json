@@ -284,7 +284,7 @@
       "2026-09": 17274,
       "2026-10": 18358,
       "2026-11": 19204,
-      "2026-12": 19331
+      "2026-12": 19333
     },
     "unique_users": {
       "2026-04": 1357,
@@ -1150,7 +1150,7 @@
       "value": 30,
       "type": "additive",
       "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
-      "note": "single-month window 2026-12-01..05; saved-metric definitions computed with segmentId sjHJR3590z6j"
+      "note": "single-month window 2026-12-01..06; saved-metric definitions computed with segmentId sjHJR3590z6j"
     },
     {
       "month": "2025-10",
@@ -1750,7 +1750,7 @@
       "value": 5,
       "type": "additive",
       "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
-      "note": "single-month window 2026-12-01..05; saved-metric definitions computed with segmentId sjHJR3590z6j"
+      "note": "single-month window 2026-12-01..06; saved-metric definitions computed with segmentId sjHJR3590z6j"
     },
     {
       "month": "2025-10",
@@ -1982,7 +1982,7 @@
       "value": 969,
       "type": "snapshot",
       "source": "see note",
-      "note": "2200 + 19 / 19204 + 127 / 967 + 2 (Dec 1-5 completo; control de resta Sin DEV desde 2025-12-07: usuarios 1806-1787=19, prompters 805-803=2, sesiones directo 127 sin segmento; consultas del 2026-12-06)"
+      "note": "2200 + 19 / 19204 + 129 / 967 + 2 (Dec 1-6 completo; control de resta Sin DEV desde 2025-12-08: usuarios 1805-1786=19, prompters 805-803=2, sesiones directo 129 sin segmento; consultas del 2026-12-07)"
     },
     {
       "month": "2026-04",
@@ -2051,10 +2051,10 @@
     {
       "month": "2026-12",
       "metric": "sessions",
-      "value": 19331,
+      "value": 19333,
       "type": "snapshot",
       "source": "see note",
-      "note": "2200 + 19 / 19204 + 127 / 967 + 2 (Dec 1-5 completo; control de resta Sin DEV desde 2025-12-07: usuarios 1806-1787=19, prompters 805-803=2, sesiones directo 127 sin segmento; consultas del 2026-12-06)"
+      "note": "2200 + 19 / 19204 + 129 / 967 + 2 (Dec 1-6 completo; control de resta Sin DEV desde 2025-12-08: usuarios 1805-1786=19, prompters 805-803=2, sesiones directo 129 sin segmento; consultas del 2026-12-07)"
     },
     {
       "month": "2026-04",
@@ -2102,7 +2102,7 @@
       "value": 2219,
       "type": "snapshot",
       "source": "see note",
-      "note": "2200 + 19 / 19204 + 127 / 967 + 2 (Dec 1-5 completo; control de resta Sin DEV desde 2025-12-07: usuarios 1806-1787=19, prompters 805-803=2, sesiones directo 127 sin segmento; consultas del 2026-12-06)"
+      "note": "2200 + 19 / 19204 + 129 / 967 + 2 (Dec 1-6 completo; control de resta Sin DEV desde 2025-12-08: usuarios 1805-1786=19, prompters 805-803=2, sesiones directo 129 sin segmento; consultas del 2026-12-07)"
     }
   ]
 }
