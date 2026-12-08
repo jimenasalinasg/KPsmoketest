@@ -97,7 +97,7 @@
       "2026-09": 77,
       "2026-10": 138,
       "2026-11": 136,
-      "2026-12": 30
+      "2026-12": 31
     },
     "cs_search_bar": {
       "2025-10": 0,
@@ -162,7 +162,7 @@
       "2026-09": 392,
       "2026-10": 62,
       "2026-11": 43,
-      "2026-12": 5
+      "2026-12": 14
     },
     "os_source_panel": {
       "2025-10": 53,
@@ -269,7 +269,7 @@
       "2026-09": 923,
       "2026-10": 950,
       "2026-11": 967,
-      "2026-12": 969
+      "2026-12": 970
     },
     "prompts_sent": {
       "2026-04": 768,
@@ -284,7 +284,7 @@
       "2026-09": 17274,
       "2026-10": 18358,
       "2026-11": 19204,
-      "2026-12": 19333
+      "2026-12": 19361
     },
     "unique_users": {
       "2026-04": 1357,
@@ -292,7 +292,7 @@
       "2026-09": 2053,
       "2026-10": 2132,
       "2026-11": 2200,
-      "2026-12": 2219
+      "2026-12": 2220
     }
   },
   "rows": [
@@ -1147,10 +1147,10 @@
     {
       "month": "2026-12",
       "metric": "cs_queries",
-      "value": 30,
+      "value": 31,
       "type": "additive",
       "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
-      "note": "single-month window 2026-12-01..06; saved-metric definitions computed with segmentId sjHJR3590z6j"
+      "note": "single-month window 2026-12-01..07; saved-metric definitions computed with segmentId sjHJR3590z6j"
     },
     {
       "month": "2025-10",
@@ -1747,10 +1747,10 @@
     {
       "month": "2026-12",
       "metric": "os_highlight",
-      "value": 5,
+      "value": 14,
       "type": "additive",
       "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
-      "note": "single-month window 2026-12-01..06; saved-metric definitions computed with segmentId sjHJR3590z6j"
+      "note": "single-month window 2026-12-01..07; saved-metric definitions computed with segmentId sjHJR3590z6j"
     },
     {
       "month": "2025-10",
@@ -1979,10 +1979,10 @@
     {
       "month": "2026-12",
       "metric": "prompters",
-      "value": 969,
+      "value": 970,
       "type": "snapshot",
       "source": "see note",
-      "note": "2200 + 19 / 19204 + 129 / 967 + 2 (Dec 1-6 completo; control de resta Sin DEV desde 2025-12-08: usuarios 1805-1786=19, prompters 805-803=2, sesiones directo 129 sin segmento; consultas del 2026-12-07)"
+      "note": "2200 + 20 / 19204 + 157 / 967 + 3 (Dec 1-7 completo; control de resta Sin DEV desde 2025-12-09: usuarios 1800-1780=20, prompters 801-798=3, sesiones directo 157 sin segmento; consultas del 2026-12-08)"
     },
     {
       "month": "2026-04",
@@ -2051,10 +2051,10 @@
     {
       "month": "2026-12",
       "metric": "sessions",
-      "value": 19333,
+      "value": 19361,
       "type": "snapshot",
       "source": "see note",
-      "note": "2200 + 19 / 19204 + 129 / 967 + 2 (Dec 1-6 completo; control de resta Sin DEV desde 2025-12-08: usuarios 1805-1786=19, prompters 805-803=2, sesiones directo 129 sin segmento; consultas del 2026-12-07)"
+      "note": "2200 + 20 / 19204 + 157 / 967 + 3 (Dec 1-7 completo; control de resta Sin DEV desde 2025-12-09: usuarios 1800-1780=20, prompters 801-798=3, sesiones directo 157 sin segmento; consultas del 2026-12-08)"
     },
     {
       "month": "2026-04",
@@ -2099,10 +2099,10 @@
     {
       "month": "2026-12",
       "metric": "unique_users",
-      "value": 2219,
+      "value": 2220,
       "type": "snapshot",
       "source": "see note",
-      "note": "2200 + 19 / 19204 + 129 / 967 + 2 (Dec 1-6 completo; control de resta Sin DEV desde 2025-12-08: usuarios 1805-1786=19, prompters 805-803=2, sesiones directo 129 sin segmento; consultas del 2026-12-07)"
+      "note": "2200 + 20 / 19204 + 157 / 967 + 3 (Dec 1-7 completo; control de resta Sin DEV desde 2025-12-09: usuarios 1800-1780=20, prompters 801-798=3, sesiones directo 157 sin segmento; consultas del 2026-12-08)"
     }
   ]
 }
