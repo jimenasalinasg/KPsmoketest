@@ -97,7 +97,7 @@
       "2026-09": 77,
       "2026-10": 138,
       "2026-11": 136,
-      "2026-12": 32
+      "2026-12": 39
     },
     "cs_search_bar": {
       "2025-10": 0,
@@ -162,7 +162,7 @@
       "2026-09": 392,
       "2026-10": 62,
       "2026-11": 43,
-      "2026-12": 15
+      "2026-12": 19
     },
     "os_source_panel": {
       "2025-10": 53,
@@ -269,7 +269,7 @@
       "2026-09": 923,
       "2026-10": 950,
       "2026-11": 967,
-      "2026-12": 970
+      "2026-12": 972
     },
     "prompts_sent": {
       "2026-04": 768,
@@ -284,7 +284,7 @@
       "2026-09": 17274,
       "2026-10": 18358,
       "2026-11": 19204,
-      "2026-12": 19379
+      "2026-12": 19411
     },
     "unique_users": {
       "2026-04": 1357,
@@ -292,7 +292,7 @@
       "2026-09": 2053,
       "2026-10": 2132,
       "2026-11": 2200,
-      "2026-12": 2221
+      "2026-12": 2223
     }
   },
   "rows": [
@@ -1147,10 +1147,10 @@
     {
       "month": "2026-12",
       "metric": "cs_queries",
-      "value": 32,
+      "value": 39,
       "type": "additive",
       "source": "FullStory segmento Sin DEV (copy)",
-      "note": "Dec 1-8 completo; nuevos usuarios/prompters desde 2025-12-10; consultas del 2026-12-09"
+      "note": "Dec 1-9 completo; nuevos usuarios/prompters desde 2025-12-11; consultas del 2026-12-10"
     },
     {
       "month": "2025-10",
@@ -1747,10 +1747,10 @@
     {
       "month": "2026-12",
       "metric": "os_highlight",
-      "value": 15,
+      "value": 19,
       "type": "additive",
       "source": "FullStory segmento Sin DEV (copy)",
-      "note": "Dec 1-8 completo; nuevos usuarios/prompters desde 2025-12-10; consultas del 2026-12-09"
+      "note": "Dec 1-9 completo; nuevos usuarios/prompters desde 2025-12-11; consultas del 2026-12-10"
     },
     {
       "month": "2025-10",
@@ -1979,10 +1979,10 @@
     {
       "month": "2026-12",
       "metric": "prompters",
-      "value": 970,
+      "value": 972,
       "type": "snapshot",
       "source": "FullStory segmento Sin DEV (copy)",
-      "note": "Dec 1-8 completo; nuevos usuarios/prompters desde 2025-12-10; consultas del 2026-12-09"
+      "note": "Dec 1-9 completo; nuevos usuarios/prompters desde 2025-12-11; consultas del 2026-12-10"
     },
     {
       "month": "2026-04",
@@ -2051,10 +2051,10 @@
     {
       "month": "2026-12",
       "metric": "sessions",
-      "value": 19379,
+      "value": 19411,
       "type": "snapshot",
       "source": "FullStory segmento Sin DEV (copy)",
-      "note": "Dec 1-8 completo; nuevos usuarios/prompters desde 2025-12-10; consultas del 2026-12-09"
+      "note": "Dec 1-9 completo; nuevos usuarios/prompters desde 2025-12-11; consultas del 2026-12-10"
     },
     {
       "month": "2026-04",
@@ -2099,10 +2099,10 @@
     {
       "month": "2026-12",
       "metric": "unique_users",
-      "value": 2221,
+      "value": 2223,
       "type": "snapshot",
       "source": "FullStory segmento Sin DEV (copy)",
-      "note": "Dec 1-8 completo; nuevos usuarios/prompters desde 2025-12-10; consultas del 2026-12-09"
+      "note": "Dec 1-9 completo; nuevos usuarios/prompters desde 2025-12-11; consultas del 2026-12-10"
     }
   ]
 }
