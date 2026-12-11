@@ -269,7 +269,7 @@
       "2026-09": 923,
       "2026-10": 950,
       "2026-11": 967,
-      "2026-12": 967
+      "2026-12": 972
     },
     "prompts_sent": {
       "2026-04": 768,
@@ -284,7 +284,7 @@
       "2026-09": 17274,
       "2026-10": 18358,
       "2026-11": 19204,
-      "2026-12": 19296
+      "2026-12": 19436
     },
     "unique_users": {
       "2026-04": 1357,
@@ -292,7 +292,7 @@
       "2026-09": 2053,
       "2026-10": 2132,
       "2026-11": 2200,
-      "2026-12": 2210
+      "2026-12": 2225
     }
   },
   "rows": [
@@ -1979,10 +1979,10 @@
     {
       "month": "2026-12",
       "metric": "prompters",
-      "value": 967,
+      "value": 972,
       "type": "snapshot",
       "source": "see note",
-      "note": "2200 + 10 / 19204 + 92 / 967 + 0 (Dec 1-3 completo; control de resta Sin DEV desde 2025-12-05: usuarios 1799-1789=10, prompters 805-805=0, sesiones directo 92 sin segmento; consultas del 2026-12-04)"
+      "note": "2200 + 25 / 19204 + 232 / 967 + 5 (Dec 1-10 completo; control de resta Sin DEV desde 2025-12-12: usuarios 1778-1753=25, prompters 791-786=5, sesiones directo 232 sin segmento; consultas del 2026-12-11, leidas dos veces)"
     },
     {
       "month": "2026-04",
@@ -2051,10 +2051,10 @@
     {
       "month": "2026-12",
       "metric": "sessions",
-      "value": 19296,
+      "value": 19436,
       "type": "snapshot",
       "source": "see note",
-      "note": "2200 + 10 / 19204 + 92 / 967 + 0 (Dec 1-3 completo; control de resta Sin DEV desde 2025-12-05: usuarios 1799-1789=10, prompters 805-805=0, sesiones directo 92 sin segmento; consultas del 2026-12-04)"
+      "note": "2200 + 25 / 19204 + 232 / 967 + 5 (Dec 1-10 completo; control de resta Sin DEV desde 2025-12-12: usuarios 1778-1753=25, prompters 791-786=5, sesiones directo 232 sin segmento; consultas del 2026-12-11, leidas dos veces)"
     },
     {
       "month": "2026-04",
@@ -2099,10 +2099,10 @@
     {
       "month": "2026-12",
       "metric": "unique_users",
-      "value": 2210,
+      "value": 2225,
       "type": "snapshot",
       "source": "see note",
-      "note": "2200 + 10 / 19204 + 92 / 967 + 0 (Dec 1-3 completo; control de resta Sin DEV desde 2025-12-05: usuarios 1799-1789=10, prompters 805-805=0, sesiones directo 92 sin segmento; consultas del 2026-12-04)"
+      "note": "2200 + 25 / 19204 + 232 / 967 + 5 (Dec 1-10 completo; control de resta Sin DEV desde 2025-12-12: usuarios 1778-1753=25, prompters 791-786=5, sesiones directo 232 sin segmento; consultas del 2026-12-11, leidas dos veces)"
     }
   ]
 }
