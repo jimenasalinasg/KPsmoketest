@@ -220,8 +220,8 @@ baseline,os_downloads,25,additive,fullstory,unique users: Word 16 + Excel 9 up t
 2026-11,cs_copy,1,additive,"fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",full month 2026-11-01..30 (closed 2026-12-01); calibrated css/URL recipes from the checklist (4-nov-2026)
 2026-11,median_prompts,1.5,snapshot,fullstory clicks on Open-Search-Button-textarea-Search by user + segment 'Sin DEV (copy)' sjHJR3590z6j,"Nov = days 1-19 (month to date, queried 2026-11-20): 10 users, values 7,5,3,2,2 and five 1s; the saved metric 1fbmp2OI4wee alone includes the team (13 users)"
 2026-11,prompts_sent,3276,snapshot,see note,"cumulative prompts restated 2026-12-01 from the admin console's recalculated monthly view: Mar 216, Apr 552, May 456, Jun 542, Jul 415, Aug 256, Sep 459, Oct 195, Nov 185 (sum from March 2026)"
-2026-12,unique_users,2223,snapshot,FullStory segmento Sin DEV (copy),Dec 1-9 completo; nuevos usuarios/prompters desde 2025-12-11; consultas del 2026-12-10
-2026-12,sessions,19411,snapshot,FullStory segmento Sin DEV (copy),Dec 1-9 completo; nuevos usuarios/prompters desde 2025-12-11; consultas del 2026-12-10
-2026-12,prompters,972,snapshot,FullStory segmento Sin DEV (copy),Dec 1-9 completo; nuevos usuarios/prompters desde 2025-12-11; consultas del 2026-12-10
-2026-12,os_highlight,19,additive,FullStory segmento Sin DEV (copy),Dec 1-9 completo; nuevos usuarios/prompters desde 2025-12-11; consultas del 2026-12-10
-2026-12,cs_queries,39,additive,FullStory segmento Sin DEV (copy),Dec 1-9 completo; nuevos usuarios/prompters desde 2025-12-11; consultas del 2026-12-10
+2026-12,unique_users,2225,snapshot,FullStory segmento Sin DEV (copy),Dec 1-10 completo; nuevos usuarios/prompters desde 2025-12-12; consultas del 2026-12-11
+2026-12,sessions,19436,snapshot,FullStory segmento Sin DEV (copy),Dec 1-10 completo; nuevos usuarios/prompters desde 2025-12-12; consultas del 2026-12-11
+2026-12,prompters,972,snapshot,FullStory segmento Sin DEV (copy),Dec 1-10 completo; nuevos usuarios/prompters desde 2025-12-12; consultas del 2026-12-11
+2026-12,os_highlight,19,additive,FullStory segmento Sin DEV (copy),Dec 1-10 completo; nuevos usuarios/prompters desde 2025-12-12; consultas del 2026-12-11
+2026-12,cs_queries,40,additive,FullStory segmento Sin DEV (copy),Dec 1-10 completo; nuevos usuarios/prompters desde 2025-12-12; consultas del 2026-12-11
