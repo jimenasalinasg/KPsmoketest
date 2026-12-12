@@ -4927,14 +4927,11 @@ const NOVEMBER = {
 
 // ── DECEMBER 2026 (month to date). Misma receta que noviembre; anclas = cierre de noviembre (2,200 usuarios, 19,204 sesiones, 967 prompters).
 const DECEMBER = {
-  through: "2026-12-10",
-  users: 79,                // Sin DEV (sjHJR3590z6j), metric_definition con segmentId, 1-10 dic (leido dos veces)
-  sessions: 232,            // BhsN9vxRPN7V sin segmento (todos los entornos), 1-10 dic (leido dos veces)
-  prompters: 21,            // Sin DEV, click A3vpsKJZw0X8, 1-10 dic (leido dos veces)
-  first_time: 25,           // control: usuarios Sin DEV desde 2025-12-12 hasta 10-dic (1778) menos hasta 30-nov (1753), misma consulta del 2026-12-11
-  // os_highlight y cs_queries del ledger siguen en 1-3 dic: el 11-dic build_metric con segmento dio timeout y las metricas
-  // guardadas sin segmento no reproducen el ledger (nov 52 vs 43, 146 vs 136). Pendiente de recalcular.
-  ledgerThrough: "2026-12-03",
+  through: "2026-12-11",
+  users: 83,                // Sin DEV (sjHJR3590z6j), metric_definition con segmentId, 1-11 dic
+  sessions: 287,             // BhsN9vxRPN7V sin segmento (todos los entornos)
+  prompters: 21,            // Sin DEV, click A3vpsKJZw0X8
+  first_time: 26,           // control: usuarios Sin DEV desde 2025-12-13 hasta 11-dic (1775) menos hasta 30-nov (1749), misma consulta del dia
   prompts: null, latency: null, unanswered: null, missingSources: null, // consola de admin: se cargan al cierre
 };
 
@@ -5003,8 +5000,8 @@ function DecemberMonthly() {
 
       {heading("🔍 Contextual Search & 🤖 Open Search (December · to date)")}
       <div style={grid(160)}>
-        <MCard meta="pillPageviews" label="Queries (pill views)" value={String(led("cs_queries"))} desc={`Visits across all contextual search pills · from the ledger · Dec 1–${Number(DECEMBER.ledgerThrough.slice(8))} only, refresh pending`} />
-        <MCard label="Highlights (Open Search)" value={String(led("os_highlight"))} desc={`Text highlighted in answers · from the ledger · Dec 1–${Number(DECEMBER.ledgerThrough.slice(8))} only, refresh pending`} />
+        <MCard meta="pillPageviews" label="Queries (pill views)" value={String(led("cs_queries"))} desc="Visits across all contextual search pills · from the ledger" />
+        <MCard label="Highlights (Open Search)" value={String(led("os_highlight"))} desc="Text highlighted in answers · from the ledger" />
         <MCard meta="prompts" label="Prompts sent" value="—" desc="Admin console · loaded at the close" />
         <MCard meta="latency" label="Latency" value="—" desc="Admin console · loaded at the close" small />
       </div>
