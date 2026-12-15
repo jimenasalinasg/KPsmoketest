@@ -60,6 +60,15 @@ export const INSIGHTS = {
       { title: "Faster, and coverage held", signal: "Latency 22s (25s). 89% of questions answered (88% in September); missing sources fell to 12 (27).", soWhat: "Speed improved without losing coverage.", action: "Keep reading the four console guardrails together every month." },
     ],
   },
+  "2026-12": {
+    partial: true,
+    takeaway: "Mid-December: a seasonal dip in reach, while people who come back use the content more.",
+    items: [
+      { title: "Use is down about a third", signal: "Dec 1-14 vs Nov 1-14: 91 users vs 138 (−34%), 339 sessions vs 495, 21 prompters vs 35.", soWhat: "The drop is even across every metric, which points to the end-of-year slowdown rather than a product issue.", action: "Do not react to the dip; judge December at the close and compare January with a normal month." },
+      { title: "New people arrive but don't ask", signal: "27 of 91 users are new (30%); only 5 new prompters this month.", soWhat: "The first question is still the bottleneck for newcomers.", action: "Test suggested questions on operations for first-time users in January." },
+      { title: "Highlights hold while search halves", signal: "23 Open Search highlights in 14 days (43 in all of November); chips 30 vs 59 and pill views 40 vs 72 in the same days.", soWhat: "Those who come back are working with the content more than searching.", action: "Prioritize source and copy features in answers over new search entry points." },
+    ],
+  },
   "2026-11": {
     takeaway: "Reach passes October, carried by returning users; new users still trail.",
     items: [

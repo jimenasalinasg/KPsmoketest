@@ -4970,6 +4970,8 @@ function DecemberMonthly() {
         <div style={{ fontSize: T.sm, color: INK3 }}>IDB Knowledge Platform · Source: FullStory (segment Sin DEV) and the ledger · Updated daily, last complete day: {through}</div>
       </div>
 
+      <TopInsights month="2026-12" />
+
       <div style={{ background: NAVY, borderRadius: R.lg, padding: "16px 20px" }}>
         <div style={{ fontSize: T.micro, textTransform: "uppercase", letterSpacing: "0.04em", color: ON_DARK_2, marginBottom: 14 }}>
           Cumulative totals — Sep 1, 2025 to {through}, 2026 · month to date (November close + December)
@@ -5002,6 +5004,10 @@ function DecemberMonthly() {
       <div style={grid(160)}>
         <MCard meta="pillPageviews" label="Queries (pill views)" value={String(led("cs_queries"))} desc="Visits across all contextual search pills · from the ledger" />
         <MCard label="Highlights (Open Search)" value={String(led("os_highlight"))} desc="Text highlighted in answers · from the ledger" />
+        <MCard label="Global Search events" value={String(L(M, "cs_chips") + L(M, "cs_search_bar"))} desc={`Chips ${led("cs_chips")} · search bar ${led("cs_search_bar")} · from the ledger`} />
+        <MCard label="Highlights (Contextual)" value={String(L(M, "cs_highlight_detail") + L(M, "cs_highlight_cards"))} desc={`Project detail ${led("cs_highlight_detail")} · cards ${led("cs_highlight_cards")} · from the ledger`} />
+        <MCard label="Source link clicks" value={String(led("cs_source_link"))} desc="Contextual search · from the ledger" />
+        <MCard label="Copies (Contextual)" value={String(led("cs_copy"))} desc="Copy button on project detail · from the ledger" />
         <MCard meta="prompts" label="Prompts sent" value="—" desc="Admin console · loaded at the close" />
         <MCard meta="latency" label="Latency" value="—" desc="Admin console · loaded at the close" small />
       </div>
