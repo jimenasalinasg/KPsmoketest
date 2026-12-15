@@ -4943,10 +4943,10 @@ const WRAPPED_ON = import.meta.env.VITE_WRAPPED === "1" || (typeof window !== "u
 // ── KP WRAPPED: filas mensuales reales (bloques de arriba). Noviembre es parcial.
 const WRAPPED_MONTHS = [
   ["2026-04", APRIL], ["2026-05", MAY], ["2026-06", JUNE], ["2026-07", JULY], ["2026-08", AUGUST],
-  ["2026-09", SEPTEMBER], ["2026-10", OCTOBER], ["2026-11", NOVEMBER],
+  ["2026-09", SEPTEMBER], ["2026-10", OCTOBER], ["2026-11", NOVEMBER], ["2026-12", DECEMBER],
 ].map(([month, b]) => ({
   month, users: b.users, sessions: b.sessions, first_time: b.first_time ?? null, prompts: b.prompts ?? null, latency: b.latency ? parseInt(b.latency, 10) : null,
-  partial: false, through: null,
+  partial: month === "2026-12", through: month === "2026-12" ? Number(DECEMBER.through.slice(8)) : null,
 }));
 
 // ── DECEMBER MONTHLY VIEW (to date) ─────────────────────────
