@@ -32,7 +32,8 @@
       "2026-08": 0,
       "2026-09": 18,
       "2026-10": 104,
-      "2026-11": 119
+      "2026-11": 119,
+      "2026-12": 30
     },
     "cs_copy": {
       "2025-10": 13,
@@ -48,7 +49,8 @@
       "2026-08": 19,
       "2026-09": 1,
       "2026-10": 2,
-      "2026-11": 1
+      "2026-11": 1,
+      "2026-12": 0
     },
     "cs_highlight_cards": {
       "2025-10": 2,
@@ -64,7 +66,8 @@
       "2026-08": 5,
       "2026-09": 2,
       "2026-10": 10,
-      "2026-11": 9
+      "2026-11": 9,
+      "2026-12": 0
     },
     "cs_highlight_detail": {
       "2025-10": 35,
@@ -80,7 +83,8 @@
       "2026-08": 9,
       "2026-09": 0,
       "2026-10": 9,
-      "2026-11": 6
+      "2026-11": 6,
+      "2026-12": 9
     },
     "cs_queries": {
       "2025-10": 194,
@@ -113,7 +117,8 @@
       "2026-08": 19,
       "2026-09": 43,
       "2026-10": 31,
-      "2026-11": 33
+      "2026-11": 33,
+      "2026-12": 11
     },
     "cs_source_link": {
       "2025-10": 8,
@@ -129,7 +134,8 @@
       "2026-08": 1,
       "2026-09": 5,
       "2026-10": 4,
-      "2026-11": 3
+      "2026-11": 3,
+      "2026-12": 4
     },
     "os_copy": {
       "2025-10": 0,
@@ -697,6 +703,14 @@
       "note": "full month 2026-11-01..30 (closed 2026-12-01); calibrated css/URL recipes from the checklist (4-nov-2026)"
     },
     {
+      "month": "2026-12",
+      "metric": "cs_chips",
+      "value": 30,
+      "type": "additive",
+      "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
+      "note": "Dec 1-14 completo (parcial); recetas css/URL del checklist (4-nov-2026); consultas del 2026-12-15"
+    },
+    {
       "month": "2025-10",
       "metric": "cs_copy",
       "value": 13,
@@ -807,6 +821,14 @@
       "type": "additive",
       "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
       "note": "full month 2026-11-01..30 (closed 2026-12-01); calibrated css/URL recipes from the checklist (4-nov-2026)"
+    },
+    {
+      "month": "2026-12",
+      "metric": "cs_copy",
+      "value": 0,
+      "type": "additive",
+      "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
+      "note": "Dec 1-14 completo (parcial); recetas css/URL del checklist (4-nov-2026); consultas del 2026-12-15"
     },
     {
       "month": "2025-10",
@@ -921,6 +943,14 @@
       "note": "full month 2026-11-01..30 (closed 2026-12-01); calibrated css/URL recipes from the checklist (4-nov-2026)"
     },
     {
+      "month": "2026-12",
+      "metric": "cs_highlight_cards",
+      "value": 0,
+      "type": "additive",
+      "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
+      "note": "Dec 1-14 completo (parcial); recetas css/URL del checklist (4-nov-2026); consultas del 2026-12-15"
+    },
+    {
       "month": "2025-10",
       "metric": "cs_highlight_detail",
       "value": 35,
@@ -1031,6 +1061,14 @@
       "type": "additive",
       "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
       "note": "full month 2026-11-01..30 (closed 2026-12-01); calibrated css/URL recipes from the checklist (4-nov-2026)"
+    },
+    {
+      "month": "2026-12",
+      "metric": "cs_highlight_detail",
+      "value": 9,
+      "type": "additive",
+      "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
+      "note": "Dec 1-14 completo (parcial); recetas css/URL del checklist (4-nov-2026); consultas del 2026-12-15"
     },
     {
       "month": "2025-10",
@@ -1265,6 +1303,14 @@
       "note": "full month 2026-11-01..30 (closed 2026-12-01); calibrated css/URL recipes from the checklist (4-nov-2026)"
     },
     {
+      "month": "2026-12",
+      "metric": "cs_search_bar",
+      "value": 11,
+      "type": "additive",
+      "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
+      "note": "Dec 1-14 completo (parcial); recetas css/URL del checklist (4-nov-2026); consultas del 2026-12-15"
+    },
+    {
       "month": "2025-10",
       "metric": "cs_source_link",
       "value": 8,
@@ -1375,6 +1421,14 @@
       "type": "additive",
       "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
       "note": "full month 2026-11-01..30 (closed 2026-12-01); calibrated css/URL recipes from the checklist (4-nov-2026)"
+    },
+    {
+      "month": "2026-12",
+      "metric": "cs_source_link",
+      "value": 4,
+      "type": "additive",
+      "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
+      "note": "Dec 1-14 completo (parcial); recetas css/URL del checklist (4-nov-2026); consultas del 2026-12-15"
     },
     {
       "month": "2026-04",
