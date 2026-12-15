@@ -269,7 +269,7 @@ export default function KPWrapped({ months: monthRows }) {
         <div style={{ display: "grid", gridTemplateColumns: "repeat(24,1fr)", gap: 3, marginTop: 6, font: "500 10px \"DM Mono\", monospace", color: "var(--faint)" }}>
           {HOURS_ET.values.map((_, h) => <span key={h} style={{ textAlign: "center" }}>{h % 6 === 0 ? hourLabel(h).replace(" ", "") : ""}</span>)}
         </div>
-                <p className="kpw-note">Sesiones por día de la semana (segmento Sin DEV), {week.days} días con datos hasta el {DAILY_THROUGH.slice(8)}-nov; día calendario en UTC. Por hora: Sesiones por hora en octubre (2 al 31), segmento Sin DEV, convertidas de UTC a la hora de Washington (UTC−4); no cambia con el rango. Una sesión que cruza dos horas cuenta en ambas. El pico de las 11 a. m. lo empuja un solo día: el 7 de octubre hubo 15 sesiones a esa hora.</p>
+                <p className="kpw-note">Sesiones por día de la semana (segmento Sin DEV), {week.days} días con datos hasta el {Number(DAILY_THROUGH.slice(8))}-{DAILY_THROUGH.slice(5,7) === "12" ? "dic" : "nov"}; día calendario en UTC. Por hora: Sesiones por hora en octubre (2 al 31), segmento Sin DEV, convertidas de UTC a la hora de Washington (UTC−4); no cambia con el rango. Una sesión que cruza dos horas cuenta en ambas. El pico de las 11 a. m. lo empuja un solo día: el 7 de octubre hubo 15 sesiones a esa hora.</p>
         </> : <p className="kpw-p kpw-rise">Sin datos diarios en este rango.</p>}
       </Section>
 
