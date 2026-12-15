@@ -34,6 +34,16 @@ export const RECOS = [
  },
  {
   "kind": "Big bet",
+  "name": "Agentes que llevan el conocimiento al momento de la operación (2027, en exploración)",
+  "note": "Propuesta en prototipo, no validada con usuarios. La KP pasa de esperar la pregunta a avisar cuando una operación cambia de etapa: antecedentes al crear la operación, riesgos faltantes en el diseño, lecciones clave al entrar en ejecución, alertas tempranas ante desembolsos atrasados y lecciones prellenadas para el PCR. Todo con fuente verificable y sin publicar nada sin aprobación. Avanza en tres niveles: (1) la KP como MCP para Copilot y Claude en Teams; (2) la KP conectada por MCP a los sistemas de operaciones y al PMR para saber cuándo actuar; (3) add-ons dentro de Project Preparation y LWA. Se apoya en los casos que ya piden conexión a sistemas y en la baja tasa de segunda visita.",
+  "refs": [
+   "s30",
+   "s32",
+   "s50"
+  ]
+ },
+ {
+  "kind": "Big bet",
   "name": "Normativa y procesos del Banco como fuente oficial",
   "note": "Nuevo en diciembre. 3 casos confirmados (s14, s32, s54) y 6 sesiones de noviembre que preguntan por reglas del propio Banco: adquisiciones, Procure+, indicadores del Impact Framework, cambios de Representante. Decidir si políticas y guías entran en el alcance; si entran, responder con el documento oficial vigente.",
   "refs": [
@@ -96,7 +106,7 @@ export const RECOS = [
   ]
  }
 ];
-export const RECOS_FOOT = "Ya implementado: comparación estructurada (tablas), trazabilidad (enlace a fuente) y exportación como flujo de primera clase (.docx, Excel, listados). A vigilar: «revisor transversal» (2 confirmados), preferencia por navegación estructurada sobre chat cuando el usuario ya sabe qué proyecto buscar (s48, 1 confirmado) y preguntas repetidas en inglés (s57, hipótesis). Actualizado el 3-dic-2026 con el barrido de noviembre (27 sesiones, 1 al 26 nov).";
+export const RECOS_FOOT = "Ya implementado: comparación estructurada (tablas), trazabilidad (enlace a fuente) y exportación como flujo de primera clase (.docx, Excel, listados). A vigilar: «revisor transversal» (2 confirmados), preferencia por navegación estructurada sobre chat cuando el usuario ya sabe qué proyecto buscar (s48, 1 confirmado) y preguntas repetidas en inglés (s57, hipótesis). Actualizado el 3-dic-2026 con el barrido de noviembre (27 sesiones, 1 al 26 nov); propuesta de agentes agregada el 15-dic-2026.";
 export const CASES = [
  {
   "id": "s48",
