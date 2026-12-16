@@ -33,7 +33,7 @@
       "2026-09": 18,
       "2026-10": 104,
       "2026-11": 119,
-      "2026-12": 30
+      "2026-12": 35
     },
     "cs_copy": {
       "2025-10": 13,
@@ -118,7 +118,7 @@
       "2026-09": 43,
       "2026-10": 31,
       "2026-11": 33,
-      "2026-12": 11
+      "2026-12": 14
     },
     "cs_source_link": {
       "2025-10": 8,
@@ -168,7 +168,7 @@
       "2026-09": 392,
       "2026-10": 62,
       "2026-11": 43,
-      "2026-12": 23
+      "2026-12": 35
     },
     "os_source_panel": {
       "2025-10": 53,
@@ -275,7 +275,7 @@
       "2026-09": 923,
       "2026-10": 950,
       "2026-11": 967,
-      "2026-12": 972
+      "2026-12": 975
     },
     "prompts_sent": {
       "2026-04": 768,
@@ -290,7 +290,7 @@
       "2026-09": 17274,
       "2026-10": 18358,
       "2026-11": 19204,
-      "2026-12": 19543
+      "2026-12": 19578
     },
     "unique_users": {
       "2026-04": 1357,
@@ -298,7 +298,7 @@
       "2026-09": 2053,
       "2026-10": 2132,
       "2026-11": 2200,
-      "2026-12": 2227
+      "2026-12": 2232
     }
   },
   "rows": [
@@ -705,10 +705,10 @@
     {
       "month": "2026-12",
       "metric": "cs_chips",
-      "value": 30,
+      "value": 35,
       "type": "additive",
-      "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
-      "note": "Dec 1-14 completo (parcial); recetas css/URL del checklist (4-nov-2026); consultas del 2026-12-15"
+      "source": "FullStory segmento Sin DEV (copy)",
+      "note": "Dec 1-15 completo; nuevos usuarios/prompters desde 2025-12-17; cs_* con recetas css/URL del checklist; consultas del 2026-12-16"
     },
     {
       "month": "2025-10",
@@ -827,8 +827,8 @@
       "metric": "cs_copy",
       "value": 0,
       "type": "additive",
-      "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
-      "note": "Dec 1-14 completo (parcial); recetas css/URL del checklist (4-nov-2026); consultas del 2026-12-15"
+      "source": "FullStory segmento Sin DEV (copy)",
+      "note": "Dec 1-15 completo; nuevos usuarios/prompters desde 2025-12-17; cs_* con recetas css/URL del checklist; consultas del 2026-12-16"
     },
     {
       "month": "2025-10",
@@ -947,8 +947,8 @@
       "metric": "cs_highlight_cards",
       "value": 0,
       "type": "additive",
-      "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
-      "note": "Dec 1-14 completo (parcial); recetas css/URL del checklist (4-nov-2026); consultas del 2026-12-15"
+      "source": "FullStory segmento Sin DEV (copy)",
+      "note": "Dec 1-15 completo; nuevos usuarios/prompters desde 2025-12-17; cs_* con recetas css/URL del checklist; consultas del 2026-12-16"
     },
     {
       "month": "2025-10",
@@ -1067,8 +1067,8 @@
       "metric": "cs_highlight_detail",
       "value": 9,
       "type": "additive",
-      "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
-      "note": "Dec 1-14 completo (parcial); recetas css/URL del checklist (4-nov-2026); consultas del 2026-12-15"
+      "source": "FullStory segmento Sin DEV (copy)",
+      "note": "Dec 1-15 completo; nuevos usuarios/prompters desde 2025-12-17; cs_* con recetas css/URL del checklist; consultas del 2026-12-16"
     },
     {
       "month": "2025-10",
@@ -1188,7 +1188,7 @@
       "value": 40,
       "type": "additive",
       "source": "FullStory segmento Sin DEV (copy)",
-      "note": "Dec 1-14 completo; nuevos usuarios/prompters desde 2025-12-16; consultas del 2026-12-15"
+      "note": "Dec 1-15 completo; nuevos usuarios/prompters desde 2025-12-17; cs_* con recetas css/URL del checklist; consultas del 2026-12-16"
     },
     {
       "month": "2025-10",
@@ -1305,10 +1305,10 @@
     {
       "month": "2026-12",
       "metric": "cs_search_bar",
-      "value": 11,
+      "value": 14,
       "type": "additive",
-      "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
-      "note": "Dec 1-14 completo (parcial); recetas css/URL del checklist (4-nov-2026); consultas del 2026-12-15"
+      "source": "FullStory segmento Sin DEV (copy)",
+      "note": "Dec 1-15 completo; nuevos usuarios/prompters desde 2025-12-17; cs_* con recetas css/URL del checklist; consultas del 2026-12-16"
     },
     {
       "month": "2025-10",
@@ -1427,8 +1427,8 @@
       "metric": "cs_source_link",
       "value": 4,
       "type": "additive",
-      "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
-      "note": "Dec 1-14 completo (parcial); recetas css/URL del checklist (4-nov-2026); consultas del 2026-12-15"
+      "source": "FullStory segmento Sin DEV (copy)",
+      "note": "Dec 1-15 completo; nuevos usuarios/prompters desde 2025-12-17; cs_* con recetas css/URL del checklist; consultas del 2026-12-16"
     },
     {
       "month": "2026-04",
@@ -1801,10 +1801,10 @@
     {
       "month": "2026-12",
       "metric": "os_highlight",
-      "value": 23,
+      "value": 35,
       "type": "additive",
       "source": "FullStory segmento Sin DEV (copy)",
-      "note": "Dec 1-14 completo; nuevos usuarios/prompters desde 2025-12-16; consultas del 2026-12-15"
+      "note": "Dec 1-15 completo; nuevos usuarios/prompters desde 2025-12-17; cs_* con recetas css/URL del checklist; consultas del 2026-12-16"
     },
     {
       "month": "2025-10",
@@ -2033,10 +2033,10 @@
     {
       "month": "2026-12",
       "metric": "prompters",
-      "value": 972,
+      "value": 975,
       "type": "snapshot",
       "source": "FullStory segmento Sin DEV (copy)",
-      "note": "Dec 1-14 completo; nuevos usuarios/prompters desde 2025-12-16; consultas del 2026-12-15"
+      "note": "Dec 1-15 completo; nuevos usuarios/prompters desde 2025-12-17; cs_* con recetas css/URL del checklist; consultas del 2026-12-16"
     },
     {
       "month": "2026-04",
@@ -2105,10 +2105,10 @@
     {
       "month": "2026-12",
       "metric": "sessions",
-      "value": 19543,
+      "value": 19578,
       "type": "snapshot",
       "source": "FullStory segmento Sin DEV (copy)",
-      "note": "Dec 1-14 completo; nuevos usuarios/prompters desde 2025-12-16; consultas del 2026-12-15"
+      "note": "Dec 1-15 completo; nuevos usuarios/prompters desde 2025-12-17; cs_* con recetas css/URL del checklist; consultas del 2026-12-16"
     },
     {
       "month": "2026-04",
@@ -2153,10 +2153,10 @@
     {
       "month": "2026-12",
       "metric": "unique_users",
-      "value": 2227,
+      "value": 2232,
       "type": "snapshot",
       "source": "FullStory segmento Sin DEV (copy)",
-      "note": "Dec 1-14 completo; nuevos usuarios/prompters desde 2025-12-16; consultas del 2026-12-15"
+      "note": "Dec 1-15 completo; nuevos usuarios/prompters desde 2025-12-17; cs_* con recetas css/URL del checklist; consultas del 2026-12-16"
     }
   ]
 }
