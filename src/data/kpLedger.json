@@ -151,7 +151,8 @@
       "2026-08": 45,
       "2026-09": 123,
       "2026-10": 21,
-      "2026-11": 21
+      "2026-11": 21,
+      "2026-12": 16
     },
     "os_highlight": {
       "2025-10": 0,
@@ -184,7 +185,8 @@
       "2026-08": 21,
       "2026-09": 22,
       "2026-10": 6,
-      "2026-11": 4
+      "2026-11": 4,
+      "2026-12": 0
     }
   },
   "baseline": {
@@ -1679,6 +1681,14 @@
       "note": "full month 2026-11-01..30 (closed 2026-12-01); saved-metric definitions computed with segmentId sjHJR3590z6j"
     },
     {
+      "month": "2026-12",
+      "metric": "os_copy",
+      "value": 16,
+      "type": "additive",
+      "source": "FullStory Sin DEV",
+      "note": "Dec 1-15 completo; os_copy receta copy+pageDef 93 con segmento; os_source_panel Ge6P9qbIeu3b"
+    },
+    {
       "month": "baseline",
       "metric": "os_downloads",
       "value": 25,
@@ -1917,6 +1927,14 @@
       "type": "additive",
       "source": "fullstory, segment 'Sin DEV (copy)' sjHJR3590z6j",
       "note": "full month 2026-11-01..30 (closed 2026-12-01); saved-metric definitions computed with segmentId sjHJR3590z6j"
+    },
+    {
+      "month": "2026-12",
+      "metric": "os_source_panel",
+      "value": 0,
+      "type": "additive",
+      "source": "FullStory Sin DEV",
+      "note": "Dec 1-15 completo; os_copy receta copy+pageDef 93 con segmento; os_source_panel Ge6P9qbIeu3b"
     },
     {
       "month": "2026-04",

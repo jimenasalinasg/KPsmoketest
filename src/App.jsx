@@ -4933,6 +4933,26 @@ const DECEMBER = {
   prompters: 26,            // Sin DEV, click A3vpsKJZw0X8
   first_time: 32,           // control: usuarios Sin DEV desde 2025-12-17 hasta 15-dic (1765) menos hasta 30-nov (1733), misma consulta del dia
   prompts: null, latency: null, unanswered: null, missingSources: null, // consola de admin: se cargan al cierre
+  tourCompletion: 27,       // iN3brKBr4rlY (26.83), 1-15 dic
+  thumbsUp: 0, thumbsDown: 0, // AtpRWyuThJUq / x6Z3q26RMOra
+  promptGalleryClicks: 4, recentSearchClicks: 3, newSearchClicks: 2, // lkwqkKIJQ25E / nfcBnYjQSAfT / tU5aopeDHc1k
+  wordDownloads: 0, excelDownloads: 0, // 3EkjBy6jYByB / FIw2VjBWkJ6J
+  csat: null, lwa: null,    // CSAT manual y LWA con resta manual del equipo: al cierre
+  totalCountries: 21,       // 1292887714, Sin DEV, 1-15 dic (suma 104)
+  countries: [
+    { name: "United States (HQ)", code: "US", users: 60 }, { name: "Colombia", code: "CO", users: 7 },
+    { name: "Argentina", code: "AR", users: 5 }, { name: "Brazil", code: "BR", users: 5 },
+    { name: "Mexico", code: "MX", users: 4 }, { name: "Uruguay", code: "UY", users: 4 },
+    { name: "Barbados", code: "BB", users: 3 }, { name: "Chile", code: "CL", users: 3 },
+    { name: "Costa Rica", code: "CR", users: 3 }, { name: "Bolivia", code: "BO", users: 2 },
+    { name: "Cayman Islands", code: "KY", users: 2 }, { name: "Belize", code: "BZ", users: 1 },
+    { name: "Ecuador", code: "EC", users: 1 }, { name: "El Salvador", code: "SV", users: 1 },
+    { name: "Guyana", code: "GY", users: 1 }, { name: "Honduras", code: "HN", users: 1 },
+    { name: "Italy", code: "IT", users: 1 }, { name: "Jamaica", code: "JM", users: 1 },
+    { name: "Panama", code: "PA", users: 1 }, { name: "Paraguay", code: "PY", users: 1 },
+    { name: "Peru", code: "PE", users: 1 },
+  ],
+  pills: { lessons: 8, data: 4, institutional: 3, literature: 3, similar: 3 }, // sesiones por pageDef, Sin DEV
 };
 
 // Easter egg: el tab aparece al desbloquearlo (5 clics en el titulo o codigo Konami; queda recordado en el navegador),
@@ -5010,6 +5030,35 @@ function DecemberMonthly() {
         <MCard label="Copies (Contextual)" value={String(led("cs_copy"))} desc="Copy button on project detail · from the ledger" />
         <MCard meta="prompts" label="Prompts sent" value="—" desc="Admin console · loaded at the close" />
         <MCard meta="latency" label="Latency" value="—" desc="Admin console · loaded at the close" small />
+      </div>
+
+      <div style={grid(160)}>
+        <MCard meta="tourCompletion" label="% Onboarding completed" value={`${DECEMBER.tourCompletion}%`} desc="Users who finished the tour · Dec 1–${day}" />
+        <MCard meta="sourceClicks" label="Source panel clicks" value={String(led("os_source_panel"))} desc="Open Search · from the ledger" />
+        <MCard label="Copies (Open Search)" value={String(led("os_copy"))} desc="Text copied from answers · from the ledger" />
+        <MCard label="Response feedback" value={`👍 ${DECEMBER.thumbsUp} · 👎 ${DECEMBER.thumbsDown}`} desc="AI responses rated" small />
+        <MCard meta="promptGallery" label="Prompt Gallery clicks" value={String(DECEMBER.promptGalleryClicks)} />
+        <MCard meta="recentSearch" label="Recent Search clicks" value={String(DECEMBER.recentSearchClicks)} />
+        <MCard meta="newSearch" label="New Search clicks" value={String(DECEMBER.newSearchClicks)} />
+        <MCard label="Downloads" value={String(DECEMBER.wordDownloads + DECEMBER.excelDownloads)} desc={`Word ${DECEMBER.wordDownloads} · Excel ${DECEMBER.excelDownloads}`} />
+        <MCard label="Most used pill — Lessons Learned" value={String(DECEMBER.pills.lessons)} desc={`Data ${DECEMBER.pills.data} · Institutional ${DECEMBER.pills.institutional} · Literature ${DECEMBER.pills.literature} · Similar Projects ${DECEMBER.pills.similar} · sessions`} small />
+      </div>
+
+      <div style={{ background: SURF, border: `1px solid ${BDR}`, borderRadius: R.lg, boxShadow: SHADOW, padding: "16px 20px" }}>
+        <div style={{ fontSize: T.micro, textTransform: "uppercase", letterSpacing: "0.04em", color: INK3, marginBottom: 12 }}>
+          🌎 Geographic Reach — {DECEMBER.totalCountries} countries · Dec 1–{day}
+        </div>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(170px, 1fr))", gap: "6px 16px" }}>
+          {DECEMBER.countries.map((c, i) => (
+            <div key={i} style={{ display: "flex", justifyContent: "space-between", gap: 6, fontSize: T.micro, color: INK2, padding: "3px 0" }}>
+              <span style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{[...c.code].map(ch => String.fromCodePoint(ch.charCodeAt(0) + 127397)).join("")} {c.name}</span>
+              <span style={{ color: INK3, flexShrink: 0 }}>{c.users}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+      <div style={{ fontSize: T.micro, color: INK3, fontStyle: "italic", lineHeight: 1.5 }}>
+        Still empty until the close: prompts, latency, answer rate and missing sources (admin console), CSAT (survey list), LWA (team removed by hand), frequent and power users (28-day snapshot at month end), users in a category, and average active time (the current query does not reproduce November's figure, so it is not shown).
       </div>
 
       <div style={{ background: SURF, border: `1px dashed ${BDR}`, borderRadius: R.lg, padding: "16px 20px", fontSize: T.xs, color: INK3, lineHeight: 1.6 }}>
