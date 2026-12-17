@@ -134,10 +134,10 @@ const D = {
   "09": [21,22,65,13,3,3,7,21,52,11,4,3,2,19,23,16,17,12,3,3,14,17,11,11,12,5,1,19,18,18],
   "10": [12,9,2,2,9,12,34,20,10,1,2,7,9,36,12,4,0,1,15,16,12,9,10,2,4,13,10,25,17,25,3],
   "11": [2,10,22,22,19,18,4,5,16,61,35,20,24,4,3,26,15,26,20,12,2,2,26,8,11,7,9,3,4,11],
-  "12": [19,27,16,25,2,1,13,16,23,11,6,0,0,15,23],
+  "12": [19,27,16,25,2,1,13,16,23,11,6,0,0,15,23,10],
 };
 export const DAILY_SESSIONS = Object.entries(D).flatMap(([m, arr]) => arr.map((v, i) => ({ date: `${YEAR}-${m}-${String(i + 1).padStart(2, "0")}`, value: v })));
-export const DAILY_THROUGH = "2026-12-15"; // 30-nov y 1-14 dic leidos el 15-dic (metrica 679247605 + Sin DEV; reproduce 24-29 nov)
+export const DAILY_THROUGH = "2026-12-16"; // 30-nov y 1-14 dic leidos el 15-dic (metrica 679247605 + Sin DEV; reproduce 24-29 nov)
 
 // Días y meses pico: el pico de cada mes medido contra el promedio de sus días hábiles (lun–vie).
 export function peakProfile(months) {
