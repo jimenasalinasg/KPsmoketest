@@ -4927,28 +4927,28 @@ const NOVEMBER = {
 
 // ── DECEMBER 2026 (month to date). Misma receta que noviembre; anclas = cierre de noviembre (2,200 usuarios, 19,204 sesiones, 967 prompters).
 const DECEMBER = {
-  through: "2026-12-17",
-  users: 113,                // Sin DEV (sjHJR3590z6j), metric_definition con segmentId, 1-17 dic
-  sessions: 421,             // BhsN9vxRPN7V sin segmento (todos los entornos)
-  prompters: 29,            // Sin DEV, click A3vpsKJZw0X8
-  first_time: 37,           // control: usuarios Sin DEV desde 2025-12-19 hasta 17-dic (1760) menos hasta 30-nov (1723), misma consulta del dia
+  through: "2026-12-18",
+  users: 119,                // Sin DEV (sjHJR3590z6j), metric_definition con segmentId, 1-18 dic
+  sessions: 449,             // BhsN9vxRPN7V sin segmento (todos los entornos)
+  prompters: 31,            // Sin DEV, click A3vpsKJZw0X8
+  first_time: 41,           // control: usuarios Sin DEV desde 2025-12-20 hasta 18-dic (1762) menos hasta 30-nov (1721), misma consulta del dia
   prompts: null, latency: null, unanswered: null, missingSources: null, // consola de admin: se cargan al cierre
-  tourCompletion: 26,       // iN3brKBr4rlY (26.09), 1-17 dic
+  tourCompletion: 29,       // iN3brKBr4rlY (28.57), 1-18 dic
   thumbsUp: 0, thumbsDown: 0, // AtpRWyuThJUq / x6Z3q26RMOra
   promptGalleryClicks: 4, recentSearchClicks: 3, newSearchClicks: 2, // lkwqkKIJQ25E / nfcBnYjQSAfT / tU5aopeDHc1k
   wordDownloads: 0, excelDownloads: 0, // 3EkjBy6jYByB / FIw2VjBWkJ6J
   csat: null, lwa: null,    // CSAT manual y LWA con resta manual del equipo: al cierre
-  totalCountries: 22,       // 1292887714, Sin DEV, 1-17 dic (suma 113)
+  totalCountries: 22,       // 1292887714, Sin DEV, 1-18 dic (suma 119)
   countries: [
-    { name: "United States (HQ)", code: "US", users: 65 },
-    { name: "Colombia", code: "CO", users: 7 },
-    { name: "Argentina", code: "AR", users: 5 },
+    { name: "United States (HQ)", code: "US", users: 67 },
+    { name: "Colombia", code: "CO", users: 8 },
+    { name: "Argentina", code: "AR", users: 6 },
     { name: "Brazil", code: "BR", users: 5 },
+    { name: "Chile", code: "CL", users: 5 },
     { name: "Mexico", code: "MX", users: 5 },
     { name: "Uruguay", code: "UY", users: 5 },
     { name: "Costa Rica", code: "CR", users: 4 },
     { name: "Barbados", code: "BB", users: 3 },
-    { name: "Chile", code: "CL", users: 3 },
     { name: "Bolivia", code: "BO", users: 2 },
     { name: "Cayman Islands", code: "KY", users: 2 },
     { name: "Peru", code: "PE", users: 2 },
