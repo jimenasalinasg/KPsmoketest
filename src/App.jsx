@@ -4927,18 +4927,18 @@ const NOVEMBER = {
 
 // ── DECEMBER 2026 (month to date). Misma receta que noviembre; anclas = cierre de noviembre (2,200 usuarios, 19,204 sesiones, 967 prompters).
 const DECEMBER = {
-  through: "2026-12-18",
-  users: 119,                // Sin DEV (sjHJR3590z6j), metric_definition con segmentId, 1-18 dic
-  sessions: 449,             // BhsN9vxRPN7V sin segmento (todos los entornos)
+  through: "2026-12-19",
+  users: 119,                // Sin DEV (sjHJR3590z6j), metric_definition con segmentId, 1-19 dic
+  sessions: 465,             // BhsN9vxRPN7V sin segmento (todos los entornos)
   prompters: 31,            // Sin DEV, click A3vpsKJZw0X8
-  first_time: 41,           // control: usuarios Sin DEV desde 2025-12-20 hasta 18-dic (1762) menos hasta 30-nov (1721), misma consulta del dia
+  first_time: 41,           // control: usuarios Sin DEV desde 2025-12-21 hasta 19-dic (1762) menos hasta 30-nov (1721), misma consulta del dia
   prompts: null, latency: null, unanswered: null, missingSources: null, // consola de admin: se cargan al cierre
-  tourCompletion: 29,       // iN3brKBr4rlY (28.57), 1-18 dic
+  tourCompletion: 29,       // iN3brKBr4rlY (28.57), 1-19 dic
   thumbsUp: 0, thumbsDown: 0, // AtpRWyuThJUq / x6Z3q26RMOra
   promptGalleryClicks: 4, recentSearchClicks: 3, newSearchClicks: 2, // lkwqkKIJQ25E / nfcBnYjQSAfT / tU5aopeDHc1k
   wordDownloads: 0, excelDownloads: 0, // 3EkjBy6jYByB / FIw2VjBWkJ6J
   csat: null, lwa: null,    // CSAT manual y LWA con resta manual del equipo: al cierre
-  totalCountries: 22,       // 1292887714, Sin DEV, 1-18 dic (suma 119)
+  totalCountries: 22,       // 1292887714, Sin DEV, 1-19 dic (suma 119)
   countries: [
     { name: "United States (HQ)", code: "US", users: 67 },
     { name: "Colombia", code: "CO", users: 8 },
