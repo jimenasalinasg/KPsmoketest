@@ -4927,27 +4927,27 @@ const NOVEMBER = {
 
 // ── DECEMBER 2026 (month to date). Misma receta que noviembre; anclas = cierre de noviembre (2,200 usuarios, 19,204 sesiones, 967 prompters).
 const DECEMBER = {
-  through: "2026-12-19",
-  users: 119,                // Sin DEV (sjHJR3590z6j), metric_definition con segmentId, 1-19 dic
-  sessions: 465,             // BhsN9vxRPN7V sin segmento (todos los entornos)
-  prompters: 31,            // Sin DEV, click A3vpsKJZw0X8
-  first_time: 41,           // control: usuarios Sin DEV desde 2025-12-21 hasta 19-dic (1762) menos hasta 30-nov (1721), misma consulta del dia
+  through: "2026-12-20",
+  users: 120,                // Sin DEV (sjHJR3590z6j), metric_definition con segmentId, 1-20 dic
+  sessions: 475,             // BhsN9vxRPN7V sin segmento (todos los entornos)
+  prompters: 32,            // Sin DEV, click A3vpsKJZw0X8
+  first_time: 40,           // control: usuarios Sin DEV desde 2025-12-22 hasta 20-dic (1761) menos hasta 30-nov (1721); baja 1 vs ayer por la ventana movil de un ano, misma consulta del dia
   prompts: null, latency: null, unanswered: null, missingSources: null, // consola de admin: se cargan al cierre
-  tourCompletion: 29,       // iN3brKBr4rlY (28.57), 1-19 dic
+  tourCompletion: 29,       // iN3brKBr4rlY (28.57), 1-20 dic
   thumbsUp: 0, thumbsDown: 0, // AtpRWyuThJUq / x6Z3q26RMOra
   promptGalleryClicks: 4, recentSearchClicks: 3, newSearchClicks: 2, // lkwqkKIJQ25E / nfcBnYjQSAfT / tU5aopeDHc1k
   wordDownloads: 0, excelDownloads: 0, // 3EkjBy6jYByB / FIw2VjBWkJ6J
   csat: null, lwa: null,    // CSAT manual y LWA con resta manual del equipo: al cierre
-  totalCountries: 22,       // 1292887714, Sin DEV, 1-19 dic (suma 119)
+  totalCountries: 23,       // 1292887714, Sin DEV, 1-20 dic (suma 120)
   countries: [
-    { name: "United States (HQ)", code: "US", users: 67 },
+    { name: "United States (HQ)", code: "US", users: 68 },
     { name: "Colombia", code: "CO", users: 8 },
     { name: "Argentina", code: "AR", users: 6 },
     { name: "Brazil", code: "BR", users: 5 },
     { name: "Chile", code: "CL", users: 5 },
-    { name: "Mexico", code: "MX", users: 5 },
     { name: "Uruguay", code: "UY", users: 5 },
     { name: "Costa Rica", code: "CR", users: 4 },
+    { name: "Mexico", code: "MX", users: 4 },
     { name: "Barbados", code: "BB", users: 3 },
     { name: "Bolivia", code: "BO", users: 2 },
     { name: "Cayman Islands", code: "KY", users: 2 },
@@ -4955,6 +4955,7 @@ const DECEMBER = {
     { name: "Belize", code: "BZ", users: 1 },
     { name: "Ecuador", code: "EC", users: 1 },
     { name: "El Salvador", code: "SV", users: 1 },
+    { name: "Germany", code: "DE", users: 1 },
     { name: "Guyana", code: "GY", users: 1 },
     { name: "Honduras", code: "HN", users: 1 },
     { name: "Italy", code: "IT", users: 1 },
@@ -4963,7 +4964,7 @@ const DECEMBER = {
     { name: "Paraguay", code: "PY", users: 1 },
     { name: "Spain", code: "ES", users: 1 },
   ],
-  pills: { lessons: 10, data: 4, institutional: 3, literature: 3, similar: 3 }, // sesiones por pageDef, Sin DEV
+  pills: { lessons: 11, data: 4, institutional: 3, literature: 3, similar: 3 }, // sesiones por pageDef, Sin DEV
 };
 
 // Easter egg: el tab aparece al desbloquearlo (5 clics en el titulo o codigo Konami; queda recordado en el navegador),
