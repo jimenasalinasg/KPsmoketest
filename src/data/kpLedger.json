@@ -292,7 +292,7 @@
       "2026-09": 17274,
       "2026-10": 18358,
       "2026-11": 19204,
-      "2026-12": 19736
+      "2026-12": 19737
     },
     "unique_users": {
       "2026-04": 1357,
@@ -710,7 +710,7 @@
       "value": 48,
       "type": "additive",
       "source": "FullStory Sin DEV",
-      "note": "Dec 1-24 completo; usuarios 2200+44 nuevos, sesiones 19204+532, prompters 967+10 nuevos"
+      "note": "Dec 1-25 completo; usuarios 2200+44 nuevos, sesiones 19204+533, prompters 967+10 nuevos"
     },
     {
       "month": "2025-10",
@@ -830,7 +830,7 @@
       "value": 0,
       "type": "additive",
       "source": "FullStory Sin DEV",
-      "note": "Dec 1-24 completo; usuarios 2200+44 nuevos, sesiones 19204+532, prompters 967+10 nuevos"
+      "note": "Dec 1-25 completo; usuarios 2200+44 nuevos, sesiones 19204+533, prompters 967+10 nuevos"
     },
     {
       "month": "2025-10",
@@ -950,7 +950,7 @@
       "value": 1,
       "type": "additive",
       "source": "FullStory Sin DEV",
-      "note": "Dec 1-24 completo; usuarios 2200+44 nuevos, sesiones 19204+532, prompters 967+10 nuevos"
+      "note": "Dec 1-25 completo; usuarios 2200+44 nuevos, sesiones 19204+533, prompters 967+10 nuevos"
     },
     {
       "month": "2025-10",
@@ -1070,7 +1070,7 @@
       "value": 9,
       "type": "additive",
       "source": "FullStory Sin DEV",
-      "note": "Dec 1-24 completo; usuarios 2200+44 nuevos, sesiones 19204+532, prompters 967+10 nuevos"
+      "note": "Dec 1-25 completo; usuarios 2200+44 nuevos, sesiones 19204+533, prompters 967+10 nuevos"
     },
     {
       "month": "2025-10",
@@ -1190,7 +1190,7 @@
       "value": 45,
       "type": "additive",
       "source": "FullStory Sin DEV",
-      "note": "Dec 1-24 completo; usuarios 2200+44 nuevos, sesiones 19204+532, prompters 967+10 nuevos"
+      "note": "Dec 1-25 completo; usuarios 2200+44 nuevos, sesiones 19204+533, prompters 967+10 nuevos"
     },
     {
       "month": "2025-10",
@@ -1310,7 +1310,7 @@
       "value": 19,
       "type": "additive",
       "source": "FullStory Sin DEV",
-      "note": "Dec 1-24 completo; usuarios 2200+44 nuevos, sesiones 19204+532, prompters 967+10 nuevos"
+      "note": "Dec 1-25 completo; usuarios 2200+44 nuevos, sesiones 19204+533, prompters 967+10 nuevos"
     },
     {
       "month": "2025-10",
@@ -1430,7 +1430,7 @@
       "value": 4,
       "type": "additive",
       "source": "FullStory Sin DEV",
-      "note": "Dec 1-24 completo; usuarios 2200+44 nuevos, sesiones 19204+532, prompters 967+10 nuevos"
+      "note": "Dec 1-25 completo; usuarios 2200+44 nuevos, sesiones 19204+533, prompters 967+10 nuevos"
     },
     {
       "month": "2026-04",
@@ -1686,7 +1686,7 @@
       "value": 47,
       "type": "additive",
       "source": "FullStory Sin DEV",
-      "note": "Dec 1-24 completo; usuarios 2200+44 nuevos, sesiones 19204+532, prompters 967+10 nuevos"
+      "note": "Dec 1-25 completo; usuarios 2200+44 nuevos, sesiones 19204+533, prompters 967+10 nuevos"
     },
     {
       "month": "baseline",
@@ -1814,7 +1814,7 @@
       "value": 87,
       "type": "additive",
       "source": "FullStory Sin DEV",
-      "note": "Dec 1-24 completo; usuarios 2200+44 nuevos, sesiones 19204+532, prompters 967+10 nuevos"
+      "note": "Dec 1-25 completo; usuarios 2200+44 nuevos, sesiones 19204+533, prompters 967+10 nuevos"
     },
     {
       "month": "2025-10",
@@ -1934,7 +1934,7 @@
       "value": 0,
       "type": "additive",
       "source": "FullStory Sin DEV",
-      "note": "Dec 1-24 completo; usuarios 2200+44 nuevos, sesiones 19204+532, prompters 967+10 nuevos"
+      "note": "Dec 1-25 completo; usuarios 2200+44 nuevos, sesiones 19204+533, prompters 967+10 nuevos"
     },
     {
       "month": "2026-04",
@@ -2054,7 +2054,7 @@
       "value": 977,
       "type": "snapshot",
       "source": "FullStory Sin DEV",
-      "note": "Dec 1-24 completo; usuarios 2200+44 nuevos, sesiones 19204+532, prompters 967+10 nuevos"
+      "note": "Dec 1-25 completo; usuarios 2200+44 nuevos, sesiones 19204+533, prompters 967+10 nuevos"
     },
     {
       "month": "2026-04",
@@ -2123,10 +2123,10 @@
     {
       "month": "2026-12",
       "metric": "sessions",
-      "value": 19736,
+      "value": 19737,
       "type": "snapshot",
       "source": "FullStory Sin DEV",
-      "note": "Dec 1-24 completo; usuarios 2200+44 nuevos, sesiones 19204+532, prompters 967+10 nuevos"
+      "note": "Dec 1-25 completo; usuarios 2200+44 nuevos, sesiones 19204+533, prompters 967+10 nuevos"
     },
     {
       "month": "2026-04",
@@ -2174,7 +2174,7 @@
       "value": 2244,
       "type": "snapshot",
       "source": "FullStory Sin DEV",
-      "note": "Dec 1-24 completo; usuarios 2200+44 nuevos, sesiones 19204+532, prompters 967+10 nuevos"
+      "note": "Dec 1-25 completo; usuarios 2200+44 nuevos, sesiones 19204+533, prompters 967+10 nuevos"
     }
   ]
 }
